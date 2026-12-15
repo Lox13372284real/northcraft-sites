@@ -3,19 +3,19 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="theme-color" content="#0A0B0D">
-  <title>Northcraft Sites — Conversion Websites for US Contractors &amp; Detailing Studios</title>
-  <meta name="description" content="We redesign outdated auto detailing, epoxy flooring, and custom deck websites into fast mobile conversion studios with interactive quote estimators. Flat $590 build in 48 hours.">
+  <meta name="theme-color" content="#E6E5E1">
+  <title>Northcraft Sites — High-Converting Web Studio for Local Brands &amp; Trades</title>
+  <meta name="description" content="Bold, fast, conversion-focused websites with interactive quote estimators for US detailing studios, contractors, and boutique hospitality brands. Preview before you pay.">
   <link rel="canonical" href="https://northcraftsites.com/">
-  <meta property="og:title" content="Northcraft Sites — Websites Built for High-Ticket US Trades">
-  <meta property="og:description" content="Fast mobile-first redesigns with 20-second quote estimators for US detailing studios, epoxy installers, and deck builders. Flat $590, preview before you pay.">
+  <meta property="og:title" content="Northcraft Sites — Conversion Web Studio">
+  <meta property="og:description" content="Bespoke mobile-first redesigns with 20-second estimators for US detailing studios, contractors, and hospitality brands. Flat builds from $590.">
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://northcraftsites.com/">
   <meta property="og:image" content="https://northcraftsites.com/assets/hero-detailing.jpg">
-  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%230A0B0D'/%3E%3Cpath d='M8 22L16 9l8 13' stroke='%23FFFFFF' stroke-width='2.5' fill='none' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%23232321'/%3E%3Cpath d='M8 22L16 9l8 13' stroke='%23F4D026' stroke-width='2.8' fill='none' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,700;12..96,800&family=Inter+Tight:wght@400;500;600;700&display=swap" rel="stylesheet">
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
@@ -24,540 +24,707 @@
     "url": "https://northcraftsites.com/",
     "email": "alex@northcraftsites.com",
     "areaServed": "United States",
-    "priceRange": "$490 - $590",
-    "description": "Conversion-focused website redesigns and interactive quote estimators for US automotive detailing studios, epoxy floor installers, and outdoor living contractors."
+    "priceRange": "$590 - $1,490",
+    "description": "Boutique conversion web studio building fast, art-directed websites and interactive quote estimators for US automotive studios, home contractors, and specialty hospitality brands."
   }
   </script>
   <style>
-    /* hallmark: v4-editorial-photo | theme: monochrome-obsidian-studio | web-quality: LCP preload, zero CLS, WCAG AA */
+    /* hallmark: v5-meren-editorial | motion: design-motion-principles (Jakub + Jhey studio weighting) */
     :root {
-      --font-display: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif;
-      --font-body: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
-      --bg: #0A0B0D;
-      --bg-soft: #111317;
-      --surface: #16191F;
-      --surface-hover: #1D2129;
-      --ink: #F7F7F5;
-      --muted: #9CA3AF;
-      --dim: #6B7280;
-      --line: rgba(255, 255, 255, 0.10);
-      --line-hi: rgba(255, 255, 255, 0.18);
+      --font-display: 'Bricolage Grotesque', -apple-system, BlinkMacSystemFont, sans-serif;
+      --font-body: 'Inter Tight', -apple-system, BlinkMacSystemFont, sans-serif;
+      --canvas: #E6E5E1;
+      --canvas-deep: #DAD8D2;
+      --charcoal: #232321;
+      --charcoal-soft: #2E2E2B;
+      --charcoal-hi: #383834;
       --white: #FFFFFF;
-      --dark-ink: #0A0B0D;
-      --accent: #E5B95C;
-      --accent-soft: rgba(229, 185, 92, 0.12);
-      --ok: #34D399;
+      --ink: #191918;
+      --muted: #5C5B57;
+      --ink-light: #F7F6F2;
+      --muted-light: rgba(247, 246, 242, 0.72);
+      --yellow: #F4D026;
+      --yellow-hover: #FFDF40;
+      --line-dark: rgba(25, 25, 24, 0.12);
+      --line-light: rgba(255, 255, 255, 0.12);
       --ease-out: cubic-bezier(0.23, 1, 0.32, 1);
-      --max-w: 1240px;
-      --r-sm: 8px;
-      --r-md: 14px;
-      --r-lg: 20px;
+      --ease-spring: cubic-bezier(0.34, 1.56, 0.64, 1);
+      --max-w: 1320px;
+      --r-pill: 999px;
+      --r-card: 26px;
+      --r-hero: 30px;
     }
 
     *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
     html { scroll-behavior: smooth; }
     html, body {
       overflow-x: clip;
-      background: var(--bg);
+      background: var(--canvas);
       color: var(--ink);
       font-family: var(--font-body);
       font-size: 16px;
-      line-height: 1.58;
+      line-height: 1.52;
       -webkit-font-smoothing: antialiased;
     }
     img { display: block; max-width: 100%; height: auto; }
     a { color: inherit; text-decoration: none; }
     button { font: inherit; color: inherit; cursor: pointer; background: none; border: none; }
-    :focus-visible { outline: 2px solid var(--white); outline-offset: 2px; }
+    :focus-visible { outline: 2.5px solid var(--charcoal); outline-offset: 3px; }
 
     .skip-link {
-      position: absolute; left: -9999px; top: 12px; z-index: 100;
-      background: var(--white); color: var(--dark-ink);
-      padding: 10px 16px; border-radius: var(--r-sm); font-weight: 600;
+      position: absolute; left: -9999px; top: 12px; z-index: 200;
+      background: var(--yellow); color: var(--ink);
+      padding: 10px 18px; border-radius: var(--r-pill); font-weight: 700;
     }
     .skip-link:focus { left: 16px; }
 
-    .wrap { width: 100%; max-width: var(--max-w); margin: 0 auto; padding: 0 28px; }
+    .shell { width: 100%; max-width: var(--max-w); margin: 0 auto; padding: 0 20px; }
 
-    /* Floating Glass Header */
-    .site-header {
-      position: fixed; top: 0; left: 0; right: 0; z-index: 50;
-      background: rgba(10, 11, 13, 0.68);
-      backdrop-filter: blur(18px);
-      -webkit-backdrop-filter: blur(18px);
-      border-bottom: 1px solid var(--line);
+    /* Meren-Inspired Floating Dark Pill Navigation Bar */
+    .top-nav {
+      position: sticky; top: 0; z-index: 80;
+      padding: 12px 0;
+      background: rgba(230, 229, 225, 0.82);
+      backdrop-filter: blur(14px);
+      -webkit-backdrop-filter: blur(14px);
     }
-    .nav-bar {
+    .nav-row {
       display: flex; align-items: center; justify-content: space-between;
-      gap: 20px; height: 68px;
+      gap: 10px; flex-wrap: nowrap;
     }
-    .brand {
-      display: inline-flex; align-items: center; gap: 10px;
-      font-family: var(--font-display); font-size: 18px; font-weight: 700;
-      letter-spacing: -0.03em; color: var(--white); white-space: nowrap;
+    .nav-group {
+      display: flex; align-items: center; gap: 6px; flex-wrap: nowrap;
     }
-    .brand-icon {
-      width: 28px; height: 28px; border-radius: 7px;
-      background: rgba(255, 255, 255, 0.08);
-      border: 1px solid var(--line-hi);
-      display: grid; place-items: center;
+    .pill-brand {
+      display: inline-flex; align-items: center; gap: 8px;
+      padding: 10px 18px; border-radius: var(--r-pill);
+      background: var(--charcoal); color: var(--yellow);
+      font-family: var(--font-display); font-weight: 800; font-size: 15px;
+      letter-spacing: -0.02em; white-space: nowrap;
+      transition: transform 140ms var(--ease-out);
     }
-    .nav-links {
-      display: flex; align-items: center; gap: 30px;
+    .pill-brand:active { transform: scale(0.96); }
+    .pill-link {
+      display: inline-flex; align-items: center; justify-content: center;
+      padding: 10px 18px; border-radius: var(--r-pill);
+      background: var(--charcoal-soft); color: var(--ink-light);
+      font-size: 14px; font-weight: 600; white-space: nowrap;
+      transition: transform 140ms var(--ease-out), background-color 160ms var(--ease-out), color 160ms var(--ease-out);
     }
-    .nav-links a {
-      font-size: 14px; font-weight: 500; color: rgba(255, 255, 255, 0.72);
-      transition: color 150ms var(--ease-out);
-    }
-    .nav-links a:hover { color: var(--white); }
-    .btn-nav {
-      display: inline-flex; align-items: center; gap: 7px;
-      padding: 9px 17px; border-radius: 999px;
-      background: var(--white); color: var(--dark-ink);
-      font-size: 13.5px; font-weight: 600; white-space: nowrap;
-      transition: transform 130ms var(--ease-out), opacity 150ms var(--ease-out);
-    }
-    .btn-nav:hover { opacity: 0.9; }
-    .btn-nav:active { transform: scale(0.97); }
+    .pill-link:hover { background: var(--charcoal); color: var(--yellow); }
+    .pill-link:active { transform: scale(0.96); }
 
-    /* Full-Bleed Architectural Hero */
-    .hero {
-      position: relative;
-      min-height: min(860px, 100svh);
-      display: flex; flex-direction: column; justify-content: flex-end;
-      padding-top: 110px; padding-bottom: 56px;
-      overflow: hidden;
+    .pill-loc {
+      display: inline-flex; align-items: center; gap: 7px;
+      padding: 10px 16px; border-radius: var(--r-pill);
+      background: var(--charcoal-soft); color: var(--ink-light);
+      font-size: 13.5px; font-weight: 600; white-space: nowrap;
     }
-    .hero-media {
+    .pill-cta {
+      display: inline-flex; align-items: center; gap: 7px;
+      padding: 10px 20px; border-radius: var(--r-pill);
+      background: var(--yellow); color: var(--ink);
+      font-size: 14px; font-weight: 700; white-space: nowrap;
+      transition: transform 140ms var(--ease-out), background-color 160ms var(--ease-out);
+    }
+    .pill-cta:hover { background: var(--yellow-hover); }
+    .pill-cta:active { transform: scale(0.96); }
+
+    /* Giant Inset Rounded Hero Card (Signature Meren Framing) */
+    .hero-wrap { padding: 2px 0 28px; }
+    .hero-card {
+      position: relative;
+      min-height: min(740px, 84svh);
+      border-radius: var(--r-hero);
+      overflow: hidden;
+      background: var(--charcoal);
+      display: flex; flex-direction: column; justify-content: space-between;
+      align-items: center; text-align: center;
+      padding: 42px 28px 44px;
+      color: var(--white);
+      box-shadow: 0 24px 70px rgba(25, 25, 24, 0.16);
+    }
+    .hero-bg {
       position: absolute; inset: 0; z-index: 0;
     }
-    .hero-media img {
-      width: 100%; height: 100%; object-fit: cover; object-position: 62% center;
+    .hero-bg img {
+      width: 100%; height: 100%; object-fit: cover; object-position: center 54%;
+      transform: scale(1.02);
     }
-    .hero-media::after {
+    .hero-bg::after {
       content: ''; position: absolute; inset: 0;
       background:
-        linear-gradient(180deg, rgba(10, 11, 13, 0.52) 0%, rgba(10, 11, 13, 0.25) 36%, rgba(10, 11, 13, 0.78) 76%, #0A0B0D 100%),
-        linear-gradient(95deg, rgba(10, 11, 13, 0.88) 0%, rgba(10, 11, 13, 0.56) 46%, rgba(10, 11, 13, 0.08) 82%);
+        radial-gradient(ellipse 85% 65% at 50% 48%, rgba(22, 22, 20, 0.22) 0%, rgba(22, 22, 20, 0.62) 100%),
+        linear-gradient(180deg, rgba(22, 22, 20, 0.48) 0%, rgba(22, 22, 20, 0.18) 44%, rgba(22, 22, 20, 0.78) 100%);
     }
-    .hero-content {
-      position: relative; z-index: 3;
-      max-width: 720px;
+    .hero-top-note {
+      position: relative; z-index: 4;
+      display: inline-flex; align-items: center; justify-content: center; gap: 8px;
+      padding: 7px 16px; border-radius: var(--r-pill);
+      background: rgba(25, 25, 24, 0.56);
+      backdrop-filter: blur(8px);
+      -webkit-backdrop-filter: blur(8px);
+      border: 1px solid rgba(255, 255, 255, 0.14);
+      font-size: 14px; font-weight: 600; color: rgba(255, 255, 255, 0.94);
     }
-    .hero h1 {
+    .hero-top-note svg { color: var(--yellow); flex-shrink: 0; }
+
+    /* Monumental Wordmark + Tilted Yellow Stickers */
+    .hero-center {
+      position: relative; z-index: 4;
+      width: 100%; max-width: 980px; margin: 16px auto;
+      padding: 18px 0;
+    }
+    .hero-title {
       font-family: var(--font-display);
-      font-size: clamp(42px, 5.8vw, 76px);
-      font-weight: 800; line-height: 0.98;
-      letter-spacing: -0.04em;
+      font-size: clamp(42px, 8.8vw, 128px);
+      font-weight: 800; line-height: 0.88;
+      letter-spacing: -0.04em; text-transform: uppercase;
       color: var(--white);
-      margin-bottom: 22px;
-      overflow-wrap: break-word; min-width: 0;
+      text-shadow: 0 14px 44px rgba(0, 0, 0, 0.42);
+      user-select: none;
     }
-    .hero-lead {
-      font-size: clamp(16.5px, 1.45vw, 19px);
-      color: rgba(247, 247, 245, 0.82);
-      max-width: 540px; line-height: 1.58;
-      margin-bottom: 32px;
+    .sticker {
+      position: absolute; z-index: 6;
+      background: var(--yellow); color: var(--ink);
+      font-family: var(--font-body); font-size: 14px; font-weight: 700;
+      padding: 8px 16px; border-radius: var(--r-pill);
+      box-shadow: 0 10px 26px rgba(0, 0, 0, 0.30);
+      white-space: nowrap;
+      transition: transform 280ms var(--ease-spring);
     }
-    .hero-actions {
-      display: flex; flex-wrap: wrap; gap: 12px; align-items: center;
-      margin-bottom: 48px;
+    .sticker:hover { transform: scale(1.08) rotate(0deg) !important; }
+    .st-1 { bottom: 6%; left: 7%; transform: rotate(-9deg); }
+    .st-2 { top: -4%; left: 53%; transform: rotate(-5deg); }
+    .st-3 { bottom: 14%; right: 6%; transform: rotate(8deg); }
+
+    .hero-bottom {
+      position: relative; z-index: 4;
+      display: flex; flex-direction: column; align-items: center; gap: 18px;
+      max-width: 600px;
     }
-    .btn-primary {
+    .hero-sub {
+      font-size: clamp(16px, 1.5vw, 19px);
+      font-weight: 500; color: rgba(255, 255, 255, 0.9);
+      line-height: 1.48;
+    }
+    .hero-btns {
+      display: flex; flex-wrap: wrap; justify-content: center; gap: 12px;
+    }
+    .btn-yellow {
       display: inline-flex; align-items: center; gap: 9px;
-      padding: 15px 26px; border-radius: 999px;
-      background: var(--white); color: var(--dark-ink);
-      font-weight: 600; font-size: 15px;
-      transition: transform 130ms var(--ease-out), opacity 150ms var(--ease-out);
+      padding: 15px 28px; border-radius: 14px;
+      background: var(--yellow); color: var(--ink);
+      font-weight: 700; font-size: 15.5px;
+      transition: transform 140ms var(--ease-out), background-color 160ms var(--ease-out);
     }
-    .btn-primary:hover { opacity: 0.92; }
-    .btn-primary:active { transform: scale(0.97); }
-    .btn-glass {
+    .btn-yellow:hover { background: var(--yellow-hover); }
+    .btn-yellow:active { transform: scale(0.96); }
+    .btn-white {
       display: inline-flex; align-items: center; gap: 8px;
-      padding: 15px 24px; border-radius: 999px;
-      background: rgba(255, 255, 255, 0.10);
-      border: 1px solid rgba(255, 255, 255, 0.24);
-      backdrop-filter: blur(12px);
-      color: var(--white); font-weight: 500; font-size: 15px;
-      transition: transform 130ms var(--ease-out), background-color 150ms var(--ease-out);
+      padding: 15px 26px; border-radius: 14px;
+      background: var(--white); color: var(--ink);
+      font-weight: 700; font-size: 15.5px;
+      transition: transform 140ms var(--ease-out), opacity 160ms var(--ease-out);
     }
-    .btn-glass:hover { background: rgba(255, 255, 255, 0.17); }
-    .btn-glass:active { transform: scale(0.97); }
+    .btn-white:hover { opacity: 0.92; }
+    .btn-white:active { transform: scale(0.96); }
 
-    .hero-bar {
-      position: relative; z-index: 3;
-      display: grid; grid-template-columns: repeat(3, minmax(0, 1fr));
-      gap: 24px; padding-top: 26px;
-      border-top: 1px solid rgba(255, 255, 255, 0.14);
+    /* Flowing Curved Yellow Ribbon Wave (Meren Signature!) */
+    .wave-band {
+      width: 100%; overflow: hidden;
+      margin: 6px 0 18px;
+      pointer-events: none; user-select: none;
     }
-    .bar-val {
-      font-family: var(--font-display); font-size: 24px; font-weight: 700;
-      letter-spacing: -0.02em; color: var(--white);
-      font-variant-numeric: tabular-nums; margin-bottom: 3px;
+    .wave-svg { width: 106%; margin-left: -3%; height: 136px; display: block; }
+    .wave-path-bg {
+      fill: none; stroke: var(--yellow); stroke-width: 44;
+      stroke-linecap: round;
     }
-    .bar-lbl { font-size: 13.5px; color: rgba(247, 247, 245, 0.68); }
+    .wave-text {
+      font-family: var(--font-display); font-weight: 800;
+      font-size: 18px; fill: var(--ink); letter-spacing: 0.04em;
+      text-transform: uppercase;
+    }
 
-    /* Shared Section Structure */
-    .section {
-      padding: 96px 0;
-      border-top: 1px solid var(--line);
-    }
+    /* Section Headers (Bold Sculptural Uppercase like Meren) */
+    .sec { padding: 64px 0; scroll-margin-top: 84px; }
     .sec-head {
       display: flex; justify-content: space-between; align-items: flex-end;
-      gap: 24px; flex-wrap: wrap; margin-bottom: 48px;
+      gap: 24px; flex-wrap: wrap; margin-bottom: 34px;
     }
-    .sec-head h2 {
+    .sec-title {
       font-family: var(--font-display);
-      font-size: clamp(30px, 3.8vw, 48px);
-      font-weight: 700; line-height: 1.05; letter-spacing: -0.035em;
-      max-width: 600px; color: var(--white);
+      font-size: clamp(32px, 4.5vw, 60px);
+      font-weight: 800; line-height: 0.96;
+      letter-spacing: -0.03em; text-transform: uppercase;
+      color: var(--ink); max-width: 720px;
     }
-    .sec-head p {
-      font-size: 15.5px; color: var(--muted); max-width: 440px;
+    .sec-sub {
+      font-size: 16px; color: var(--muted); max-width: 440px; font-weight: 500;
     }
+    .arrow-controls { display: flex; gap: 10px; }
+    .round-arrow {
+      width: 50px; height: 50px; border-radius: 50%;
+      background: var(--yellow); color: var(--ink);
+      display: grid; place-items: center;
+      transition: transform 150ms var(--ease-out), background-color 160ms var(--ease-out);
+    }
+    .round-arrow:hover { background: var(--yellow-hover); transform: scale(1.06); }
+    .round-arrow:active { transform: scale(0.94); }
 
-    /* Photographic Trade Showcase Grid */
-    .cases-grid {
-      display: grid;
-      grid-template-columns: repeat(3, minmax(0, 1fr));
-      gap: 22px;
+    /* Horizontal Interactive Showcase Cards (Meren Location Carousel Feel) */
+    .showcase-track {
+      display: flex; gap: 20px;
+      overflow-x: auto; scroll-snap-type: x mandatory;
+      scrollbar-width: none; padding-bottom: 8px;
     }
-    .case-card {
-      position: relative;
-      background: var(--bg-soft);
-      border: 1px solid var(--line);
-      border-radius: var(--r-lg);
-      overflow: hidden;
-      display: flex; flex-direction: column;
-      transition: transform 240ms var(--ease-out), border-color 200ms var(--ease-out);
+    .showcase-track::-webkit-scrollbar { display: none; }
+    .show-card {
+      flex: 0 0 min(378px, 82vw);
+      scroll-snap-align: start;
+      background: var(--white);
+      border-radius: var(--r-card);
+      padding: 14px;
+      display: flex; flex-direction: column; gap: 14px;
+      box-shadow: 0 12px 34px rgba(25, 25, 24, 0.06);
+      transition: transform 280ms var(--ease-out);
     }
-    .case-card:hover {
-      transform: translateY(-4px);
-      border-color: var(--line-hi);
+    .show-card:hover { transform: translateY(-5px); }
+    .show-photo {
+      position: relative; aspect-ratio: 16 / 11;
+      border-radius: 18px; overflow: hidden; background: var(--charcoal);
     }
-    .case-media {
-      position: relative; aspect-ratio: 16 / 10; overflow: hidden;
-      background: var(--surface);
-    }
-    .case-media img {
+    .show-photo img {
       width: 100%; height: 100%; object-fit: cover;
       transition: transform 520ms var(--ease-out);
     }
-    .case-card:hover .case-media img { transform: scale(1.04); }
-    .case-body {
-      padding: 24px; display: flex; flex-direction: column; gap: 10px; flex: 1;
+    .show-card:hover .show-photo img { transform: scale(1.05); }
+    .show-pill {
+      position: absolute; top: 12px; left: 12px;
+      background: var(--yellow); color: var(--ink);
+      font-size: 12.5px; font-weight: 700;
+      padding: 6px 13px; border-radius: var(--r-pill);
     }
-    .case-trade {
-      font-size: 13px; font-weight: 600; color: var(--accent);
+    .show-body { padding: 4px 8px 8px; display: flex; flex-direction: column; gap: 8px; flex: 1; }
+    .show-body h3 {
+      font-family: var(--font-display); font-size: 22px; font-weight: 800;
+      letter-spacing: -0.025em; line-height: 1.12;
     }
-    .case-body h3 {
-      font-family: var(--font-display); font-size: 21px; font-weight: 700;
-      letter-spacing: -0.02em; line-height: 1.2; color: var(--white);
-    }
-    .case-body p {
-      font-size: 14.5px; color: var(--muted); line-height: 1.55;
-    }
-    .case-foot {
-      margin-top: auto; padding-top: 14px;
-      border-top: 1px solid var(--line);
+    .show-body p { font-size: 14.5px; color: var(--muted); }
+    .show-foot {
+      margin-top: auto; padding-top: 12px;
+      border-top: 1px solid var(--line-dark);
       display: flex; justify-content: space-between; align-items: center;
-      font-size: 13.5px; font-weight: 600; color: var(--white);
+      font-size: 13.5px; font-weight: 700;
     }
-    .case-try {
-      display: inline-flex; align-items: center; gap: 6px;
-      color: var(--white); font-size: 13.5px; font-weight: 600;
-      transition: color 150ms var(--ease-out);
+    .show-btn {
+      padding: 7px 14px; border-radius: var(--r-pill);
+      background: var(--charcoal); color: var(--white);
+      font-size: 13px; font-weight: 700;
+      transition: transform 130ms var(--ease-out), background-color 150ms var(--ease-out), color 150ms var(--ease-out);
     }
-    .case-try:hover { color: var(--accent); }
+    .show-btn:hover { background: var(--yellow); color: var(--ink); }
+    .show-btn:active { transform: scale(0.95); }
 
-    /* Interactive Quote Estimator Showcase */
-    .est-tabs {
-      display: inline-flex; flex-wrap: wrap; gap: 6px;
-      padding: 5px; border-radius: 999px;
-      background: var(--bg-soft); border: 1px solid var(--line);
+    /* Interactive Dark Charcoal Estimator Studio Slab */
+    .est-box {
+      background: var(--charcoal); color: var(--ink-light);
+      border-radius: var(--r-hero); padding: 44px;
+      box-shadow: 0 24px 64px rgba(25, 25, 24, 0.14);
+    }
+    .est-top {
+      display: flex; justify-content: space-between; align-items: flex-end;
+      gap: 20px; flex-wrap: wrap; margin-bottom: 30px;
+    }
+    .est-top h2 {
+      font-family: var(--font-display);
+      font-size: clamp(28px, 3.6vw, 46px);
+      font-weight: 800; line-height: 1.02;
+      letter-spacing: -0.03em; text-transform: uppercase;
+      max-width: 620px; color: var(--white);
+    }
+    .trade-bar {
+      display: flex; flex-wrap: wrap; gap: 8px;
       margin-bottom: 28px;
     }
-    .est-tab {
-      padding: 10px 20px; border-radius: 999px;
-      font-size: 14px; font-weight: 600; color: var(--muted);
-      transition: transform 120ms var(--ease-out), background-color 160ms var(--ease-out), color 160ms var(--ease-out);
+    .trade-pill {
+      padding: 11px 20px; border-radius: var(--r-pill);
+      background: var(--charcoal-soft); color: var(--muted-light);
+      font-size: 14px; font-weight: 700;
+      transition: transform 130ms var(--ease-out), background-color 150ms var(--ease-out), color 150ms var(--ease-out);
     }
-    .est-tab:hover { color: var(--white); }
-    .est-tab:active { transform: scale(0.97); }
-    .est-tab.is-active {
-      background: var(--white); color: var(--dark-ink);
-    }
+    .trade-pill:hover { color: var(--white); }
+    .trade-pill:active { transform: scale(0.96); }
+    .trade-pill.is-active { background: var(--yellow); color: var(--ink); }
 
-    .est-shell {
-      background: var(--bg-soft); border: 1px solid var(--line-hi);
-      border-radius: var(--r-lg);
-      display: grid; grid-template-columns: minmax(0, 1.35fr) minmax(0, 0.9fr);
-      overflow: hidden;
+    .est-grid {
+      display: grid; grid-template-columns: minmax(0, 1.3fr) minmax(0, 0.85fr);
+      gap: 24px;
     }
-    .est-controls {
-      padding: 38px; border-right: 1px solid var(--line);
+    .est-left {
+      background: var(--charcoal-soft); border-radius: 20px; padding: 30px;
     }
-    .est-output {
-      padding: 38px; background: var(--surface);
-      display: flex; flex-direction: column; justify-content: space-between; gap: 28px;
+    .est-right {
+      background: var(--white); color: var(--ink);
+      border-radius: 20px; padding: 30px;
+      display: flex; flex-direction: column; justify-content: space-between; gap: 22px;
     }
-    .est-group { margin-bottom: 28px; }
-    .est-group:last-child { margin-bottom: 0; }
-    .est-label {
-      display: block; font-size: 13.5px; font-weight: 600;
-      color: var(--muted); margin-bottom: 12px;
+    .grp { margin-bottom: 24px; }
+    .grp:last-child { margin-bottom: 0; }
+    .grp-lbl {
+      display: block; font-size: 13.5px; font-weight: 700;
+      color: var(--yellow); margin-bottom: 11px; text-transform: uppercase; letter-spacing: 0.03em;
     }
-    .opt-list { display: flex; flex-wrap: wrap; gap: 9px; }
-    .opt-btn {
-      padding: 11px 16px; border-radius: var(--r-sm);
-      background: var(--bg); border: 1px solid var(--line-hi);
-      font-size: 14px; font-weight: 500; color: var(--ink);
-      transition: transform 120ms var(--ease-out), border-color 150ms var(--ease-out), background-color 150ms var(--ease-out), color 150ms var(--ease-out);
+    .chips { display: flex; flex-wrap: wrap; gap: 9px; }
+    .chip {
+      padding: 11px 16px; border-radius: 12px;
+      background: var(--charcoal); border: 1px solid var(--line-light);
+      color: var(--ink-light); font-size: 14.5px; font-weight: 600;
+      transition: transform 130ms var(--ease-out), background-color 150ms var(--ease-out), color 150ms var(--ease-out);
     }
-    .opt-btn:hover { border-color: rgba(255, 255, 255, 0.45); }
-    .opt-btn:active { transform: scale(0.97); }
-    .opt-btn.is-active {
-      background: var(--white); color: var(--dark-ink);
-      border-color: var(--white); font-weight: 600;
-    }
+    .chip:hover { border-color: var(--yellow); }
+    .chip:active { transform: scale(0.96); }
+    .chip.is-active { background: var(--yellow); color: var(--ink); border-color: var(--yellow); }
 
-    .out-kicker { font-size: 13.5px; color: var(--muted); margin-bottom: 8px; }
-    .out-price {
+    .price-lbl { font-size: 13.5px; font-weight: 600; color: var(--muted); }
+    .price-big {
       font-family: var(--font-display);
-      font-size: clamp(36px, 4vw, 52px);
-      font-weight: 800; letter-spacing: -0.03em; line-height: 1.02;
-      font-variant-numeric: tabular-nums;
-      color: var(--white); margin-bottom: 12px;
+      font-size: clamp(28px, 2.9vw, 42px);
+      font-weight: 800; line-height: 1.04; letter-spacing: -0.03em;
+      font-variant-numeric: tabular-nums; margin: 8px 0 10px;
+      white-space: nowrap;
     }
-    .out-meta { font-size: 14px; color: var(--muted); margin-bottom: 4px; }
-    .alert-card {
-      margin-top: 14px; padding: 15px 16px; border-radius: var(--r-md);
-      background: rgba(52, 211, 153, 0.08);
-      border: 1px solid rgba(52, 211, 153, 0.30);
-      font-size: 13.5px; color: var(--ink); line-height: 1.5;
-      display: none;
+    .price-meta { font-size: 14.5px; color: var(--muted); }
+    .sim-alert {
+      margin-top: 12px; padding: 14px 16px; border-radius: 14px;
+      background: var(--charcoal); color: var(--ink-light);
+      font-size: 13.5px; line-height: 1.48; display: none;
     }
-    .alert-card.is-open { display: block; }
-    .alert-card strong { display: block; color: var(--ok); font-size: 12.5px; margin-bottom: 4px; }
+    .sim-alert.is-open { display: block; }
+    .sim-alert strong { display: block; color: var(--yellow); margin-bottom: 4px; font-size: 12.5px; text-transform: uppercase; }
 
-    /* Process Editorial Rows */
-    .steps-grid {
+    /* Meren-Style Bento Story & Process Grid */
+    .bento-grid {
       display: grid; grid-template-columns: repeat(3, minmax(0, 1fr));
-      gap: 28px;
+      gap: 18px;
     }
-    .step-col {
-      padding-top: 24px; border-top: 1px solid var(--line-hi);
-      display: flex; flex-direction: column; gap: 10px;
+    .bento-card {
+      background: var(--charcoal); color: var(--ink-light);
+      border-radius: var(--r-card); padding: 30px;
+      display: flex; flex-direction: column; justify-content: space-between;
+      min-height: 250px; gap: 22px;
+      position: relative; overflow: hidden;
     }
-    .step-num {
-      font-family: var(--font-display); font-size: 14px; font-weight: 700;
-      color: var(--accent); font-variant-numeric: tabular-nums;
+    .bento-card.is-light {
+      background: var(--white); color: var(--ink);
     }
-    .step-col h3 {
-      font-family: var(--font-display); font-size: 23px; font-weight: 700;
-      letter-spacing: -0.025em; color: var(--white);
+    .bento-tag {
+      display: inline-block; align-self: flex-start;
+      padding: 7px 15px; border-radius: var(--r-pill);
+      background: var(--yellow); color: var(--ink);
+      font-size: 13.5px; font-weight: 700;
     }
-    .step-col p { font-size: 15px; color: var(--muted); }
+    .bento-card h3 {
+      font-family: var(--font-display); font-size: 24px; font-weight: 800;
+      letter-spacing: -0.025em; line-height: 1.12; margin-bottom: 8px;
+    }
+    .bento-card p { font-size: 15px; color: var(--muted-light); }
+    .bento-card.is-light p { color: var(--muted); }
 
-    /* Flat Pricing Block */
-    .pricing-wrap {
-      background: var(--bg-soft); border: 1px solid var(--line-hi);
-      border-radius: var(--r-lg); padding: 48px;
-      display: grid; grid-template-columns: minmax(0, 1.2fr) minmax(0, 0.8fr);
-      gap: 44px; align-items: center;
-    }
-    .pricing-wrap h2 {
-      font-family: var(--font-display);
-      font-size: clamp(28px, 3.4vw, 42px);
-      font-weight: 700; letter-spacing: -0.03em; line-height: 1.08;
-      color: var(--white); margin-bottom: 14px;
-    }
-    .pricing-sub { font-size: 16px; color: var(--muted); margin-bottom: 28px; max-width: 520px; }
-    .feat-list {
-      list-style: none;
+    /* Strategic 2-Tier Pricing Section ($590 Launch vs $1,490 Flagship) */
+    .tiers-grid {
       display: grid; grid-template-columns: repeat(2, minmax(0, 1fr));
-      gap: 12px 24px;
+      gap: 20px;
     }
-    .feat-list li {
-      display: flex; align-items: flex-start; gap: 9px;
-      font-size: 14.5px; color: var(--ink);
+    .tier-card {
+      background: var(--white); color: var(--ink);
+      border-radius: var(--r-hero); padding: 38px;
+      display: flex; flex-direction: column; gap: 22px;
+      box-shadow: 0 12px 34px rgba(25, 25, 24, 0.06);
     }
-    .feat-list svg { color: var(--accent); flex-shrink: 0; margin-top: 3px; }
+    .tier-card.is-dark {
+      background: var(--charcoal); color: var(--ink-light);
+    }
+    .tier-head {
+      display: flex; justify-content: space-between; align-items: center; gap: 12px; flex-wrap: wrap;
+    }
+    .tier-badge {
+      padding: 6px 14px; border-radius: var(--r-pill);
+      background: var(--yellow); color: var(--ink);
+      font-size: 13px; font-weight: 700;
+    }
+    .tier-turn { font-size: 13.5px; font-weight: 700; opacity: 0.72; }
+    .tier-name {
+      font-family: var(--font-display); font-size: 28px; font-weight: 800;
+      letter-spacing: -0.025em; line-height: 1.08;
+    }
+    .tier-price {
+      display: flex; align-items: baseline; flex-wrap: wrap; gap: 10px;
+      font-family: var(--font-display); font-size: clamp(44px, 4.2vw, 58px); font-weight: 800;
+      letter-spacing: -0.035em; line-height: 1; font-variant-numeric: tabular-nums;
+    }
+    .tier-price span {
+      font-size: 15.5px; font-family: var(--font-body); font-weight: 600;
+      letter-spacing: 0; opacity: 0.7;
+    }
+    .tier-desc { font-size: 15.5px; opacity: 0.82; }
+    .tier-list {
+      list-style: none; display: flex; flex-direction: column; gap: 11px;
+      padding-top: 16px; border-top: 1px solid var(--line-dark);
+    }
+    .tier-card.is-dark .tier-list { border-top-color: var(--line-light); }
+    .tier-list li {
+      display: flex; align-items: flex-start; gap: 10px;
+      font-size: 15px; font-weight: 500;
+    }
+    .tier-list svg { flex-shrink: 0; margin-top: 3px; color: var(--charcoal); }
+    .tier-card.is-dark .tier-list svg { color: var(--yellow); }
+    .tier-foot { margin-top: auto; padding-top: 8px; display: flex; flex-direction: column; gap: 10px; }
 
-    .offer-card {
-      background: var(--surface); border: 1px solid var(--line-hi);
-      border-radius: var(--r-md); padding: 32px;
+    /* Monumental Rounded Charcoal Footer with Yellow Wave (Meren Signature!) */
+    .footer-shell {
+      margin-top: 40px;
+      background: var(--charcoal); color: var(--ink-light);
+      border-radius: 38px 38px 0 0;
+      padding: 64px 0 0;
+      overflow: hidden;
+      position: relative;
     }
-    .offer-price {
-      display: flex; align-items: baseline; gap: 10px; margin-bottom: 10px;
+    .foot-grid {
+      display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 0.85fr) minmax(0, 1.35fr);
+      gap: 36px; align-items: start;
+      padding-bottom: 36px;
     }
-    .offer-num {
-      font-family: var(--font-display); font-size: 56px; font-weight: 800;
-      letter-spacing: -0.04em; line-height: 1; font-variant-numeric: tabular-nums;
-      color: var(--white);
+    .foot-brand {
+      font-family: var(--font-display); font-size: 34px; font-weight: 800;
+      color: var(--yellow); letter-spacing: -0.03em; line-height: 0.96;
+      margin-bottom: 14px;
     }
-    .offer-unit { font-size: 15px; color: var(--muted); }
-    .offer-terms {
-      font-size: 14px; color: var(--muted); line-height: 1.58;
-      padding-bottom: 22px; margin-bottom: 22px;
-      border-bottom: 1px solid var(--line);
+    .foot-note { font-size: 14.5px; color: var(--muted-light); max-width: 300px; }
+    .foot-col h4 {
+      font-size: 13px; font-weight: 700; color: var(--muted-light);
+      text-transform: uppercase; letter-spacing: 0.05em; margin-bottom: 12px;
     }
-    .offer-btns { display: flex; flex-direction: column; gap: 10px; }
-    .btn-dark {
-      display: inline-flex; align-items: center; justify-content: center; gap: 8px;
-      padding: 14px 20px; border-radius: 999px;
-      background: var(--bg); border: 1px solid var(--line-hi);
-      color: var(--white); font-size: 14.5px; font-weight: 500;
-      transition: transform 120ms var(--ease-out), border-color 150ms var(--ease-out);
+    .foot-big-num {
+      font-family: var(--font-display); font-size: clamp(28px, 3vw, 40px);
+      font-weight: 800; color: var(--yellow); line-height: 1.05; letter-spacing: -0.03em;
     }
-    .btn-dark:hover { border-color: rgba(255, 255, 255, 0.45); }
-    .btn-dark:active { transform: scale(0.97); }
-    .copy-msg {
-      min-height: 18px; font-size: 13px; color: var(--ok); text-align: center; margin-top: 4px;
+    .foot-mail {
+      display: inline-block;
+      font-family: var(--font-display);
+      font-size: clamp(19px, 2vw, 28px);
+      font-weight: 800; color: var(--yellow);
+      letter-spacing: -0.02em; white-space: nowrap;
+      transition: opacity 150ms var(--ease-out);
     }
+    .foot-mail:hover { opacity: 0.85; }
+    .foot-copy-btn {
+      margin-top: 14px; display: inline-flex; align-items: center; gap: 8px;
+      padding: 10px 18px; border-radius: var(--r-pill);
+      background: var(--charcoal-soft); color: var(--white);
+      font-size: 13.5px; font-weight: 600;
+      transition: transform 130ms var(--ease-out), background-color 150ms var(--ease-out), color 150ms var(--ease-out);
+    }
+    .foot-copy-btn:hover { background: var(--yellow); color: var(--ink); }
+    .foot-copy-btn:active { transform: scale(0.96); }
+    .copy-ok { font-size: 13px; color: var(--yellow); margin-left: 10px; font-weight: 600; }
 
-    /* Footer */
-    .site-footer {
-      border-top: 1px solid var(--line);
-      padding: 36px 0 48px;
-      font-size: 13.5px; color: var(--dim);
-    }
-    .foot-bar {
+    .foot-bottom {
       display: flex; justify-content: space-between; align-items: center;
-      gap: 16px; flex-wrap: wrap;
+      flex-wrap: wrap; gap: 14px;
+      padding: 20px 0 32px;
+      border-top: 1px solid var(--line-light);
+      font-size: 13.5px; color: var(--muted-light);
     }
-    .foot-mail { color: var(--muted); font-weight: 500; }
-    .foot-mail:hover { color: var(--white); }
 
-    @media (max-width: 960px) {
-      .cases-grid { grid-template-columns: minmax(0, 1fr); }
-      .est-shell { grid-template-columns: minmax(0, 1fr); }
-      .est-controls { border-right: none; border-bottom: 1px solid var(--line); padding: 26px; }
-      .est-output { padding: 26px; }
-      .steps-grid { grid-template-columns: minmax(0, 1fr); }
-      .pricing-wrap { grid-template-columns: minmax(0, 1fr); padding: 30px 22px; gap: 28px; }
-      .feat-list { grid-template-columns: minmax(0, 1fr); }
-      .nav-links { display: none; }
+    /* Scroll Reveal Motion (safe by default if JS disabled) */
+    .reveal {
+      opacity: 1; transform: translateY(0);
+      transition: opacity 520ms var(--ease-out), transform 520ms var(--ease-out);
     }
-    @media (max-width: 600px) {
-      .wrap { padding: 0 18px; }
-      .hero { min-height: 92svh; padding-top: 96px; padding-bottom: 40px; }
-      .hero-bar { grid-template-columns: minmax(0, 1fr); gap: 16px; }
-      .section { padding: 68px 0; }
+    .js-ready .reveal { opacity: 0; transform: translateY(22px); }
+    .js-ready .reveal.is-in { opacity: 1; transform: translateY(0); }
+
+    @media (max-width: 1020px) {
+      .nav-hide-md { display: none; }
+      .est-grid { grid-template-columns: minmax(0, 1fr); }
+      .bento-grid { grid-template-columns: minmax(0, 1fr); }
+      .tiers-grid { grid-template-columns: minmax(0, 1fr); }
+      .foot-grid { grid-template-columns: minmax(0, 1fr); }
+      .est-box { padding: 26px 20px; }
+      .tier-card { padding: 28px 22px; }
+    }
+    @media (max-width: 680px) {
+      .shell { padding: 0 14px; }
+      .pill-link, .pill-loc { display: none; }
+      .pill-brand { padding: 9px 14px; font-size: 13.5px; }
+      .pill-cta { padding: 9px 15px; font-size: 13px; }
+      .hero-card { min-height: 76svh; border-radius: 24px; padding: 24px 16px 30px; }
+      .hero-top-note { font-size: 11.5px; padding: 6px 12px; white-space: nowrap; max-width: 100%; }
+      .hero-title { font-size: clamp(38px, 11.4vw, 54px); }
+      .sticker { font-size: 11.5px; padding: 5px 11px; }
+      .st-1 { bottom: -14px; left: 4%; transform: rotate(-7deg); }
+      .st-2 { display: none; }
+      .st-3 { top: -12px; right: 4%; bottom: auto; transform: rotate(6deg); }
+      .sec { padding: 48px 0; }
+      .sec-title { font-size: clamp(28px, 8.4vw, 38px); }
+      .wave-svg { height: 96px; }
+      .foot-mail { white-space: normal; overflow-wrap: anywhere; font-size: 20px; }
+      .price-big { font-size: 32px; }
     }
     @media (prefers-reduced-motion: reduce) {
       *, *::before, *::after { transition: none !important; animation: none !important; }
+      .js-ready .reveal { opacity: 1; transform: none; }
     }
   </style>
 </head>
 <body>
   <a class="skip-link" href="#main">Skip to content</a>
 
-  <header class="site-header">
-    <div class="wrap nav-bar">
-      <a class="brand" href="/">
-        <span class="brand-icon" aria-hidden="true">
-          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="#FFFFFF" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M4 20 12 4l8 16"/></svg>
-        </span>
-        <span>Northcraft</span>
-      </a>
-      <nav class="nav-links" aria-label="Primary navigation">
-        <a href="#work">Industries</a>
-        <a href="#estimator">Live Estimator</a>
-        <a href="#process">Process</a>
-        <a href="#pricing">Pricing</a>
-      </nav>
-      <a class="btn-nav" href="mailto:alex@northcraftsites.com?subject=Private%20Website%20Preview">Request preview</a>
+  <header class="top-nav">
+    <div class="shell nav-row">
+      <div class="nav-group">
+        <a class="pill-brand" href="/">NORTHCRAFT</a>
+        <a class="pill-link" href="#work">Industries</a>
+        <a class="pill-link" href="#estimator">Live Estimator</a>
+        <a class="pill-link nav-hide-md" href="#process">Process</a>
+        <a class="pill-link" href="#pricing">Pricing</a>
+      </div>
+      <div class="nav-group">
+        <span class="pill-loc nav-hide-md">US Remote Studio</span>
+        <a class="pill-cta" href="mailto:alex@northcraftsites.com?subject=Private%20Website%20Concept%20Request">Request preview &rarr;</a>
+      </div>
     </div>
   </header>
 
   <main id="main">
-    <!-- Full-Bleed Photographic Hero -->
-    <section class="hero">
-      <div class="hero-media">
-        <img src="/assets/hero-detailing.jpg" alt="Matte chalk Porsche 911 GT3 inside a dark concrete automotive detailing studio" width="1344" height="756" fetchpriority="high">
-      </div>
+    <!-- Giant Inset Photographic Hero -->
+    <section class="hero-wrap">
+      <div class="shell">
+        <div class="hero-card">
+          <div class="hero-bg">
+            <img src="/assets/hero-detailing.jpg" alt="Matte chalk Porsche 911 GT3 inside a dark concrete automotive studio" width="1344" height="756" fetchpriority="high">
+          </div>
 
-      <div class="wrap">
-        <div class="hero-content">
-          <h1>Websites built for high-ticket trades.</h1>
-          <p class="hero-lead">We replace slow, outdated detailing, epoxy, and outdoor contractor websites with fast mobile conversion studios—previewed on your real photos before you spend a dollar.</p>
-          <div class="hero-actions">
-            <a class="btn-primary" href="mailto:alex@northcraftsites.com?subject=Private%20Website%20Preview">
-              <span>Request a private preview</span>
-              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
-            </a>
-            <a class="btn-glass" href="#estimator">Try the live estimator</a>
+          <div class="hero-top-note">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+            <span>Conversion websites for high-ticket US businesses</span>
           </div>
-        </div>
 
-        <div class="hero-bar">
-          <div>
-            <div class="bar-val">$590 flat</div>
-            <div class="bar-lbl">One-time build, zero monthly agency retainers</div>
+          <div class="hero-center">
+            <h1 class="hero-title">NORTHCRAFT<br>SITES</h1>
+            <span class="sticker st-1">Preview free first</span>
+            <span class="sticker st-2">48-hour launch</span>
+            <span class="sticker st-3">Zero monthly retainers</span>
           </div>
-          <div>
-            <div class="bar-val">48-hour launch</div>
-            <div class="bar-lbl">From preview approval to live on your domain</div>
-          </div>
-          <div>
-            <div class="bar-val">50 / 50 split</div>
-            <div class="bar-lbl">Pay the balance only after you approve staging</div>
+
+          <div class="hero-bottom">
+            <p class="hero-sub">Unmistakable studio websites and 20-second interactive quote estimators, built on your real photos before you spend a dollar.</p>
+            <div class="hero-btns">
+              <a class="btn-yellow" href="mailto:alex@northcraftsites.com?subject=Private%20Website%20Concept%20Request">
+                <span>Request a private concept</span>
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
+              </a>
+              <a class="btn-white" href="#estimator">Try the live estimator</a>
+            </div>
           </div>
         </div>
       </div>
     </section>
 
-    <!-- 3 High-Ticket Trade Showcases with Real Architectural Photography -->
-    <section class="section" id="work">
-      <div class="wrap">
-        <div class="sec-head">
-          <h2>Designed to match the quality of your actual work.</h2>
-          <p>When your jobs run $1,500 to $35,000+, a dated template website quietly sends buyers straight to the next Google result.</p>
+    <!-- Flowing Curved Yellow SVG Ribbon -->
+    <div class="wave-band" aria-hidden="true">
+      <svg class="wave-svg" viewBox="0 0 1440 150" preserveAspectRatio="none">
+        <defs>
+          <path id="wavePathTop" d="M -60 95 C 240 15, 500 150, 780 72 C 1060 -6, 1260 130, 1520 58" />
+        </defs>
+        <use href="#wavePathTop" class="wave-path-bg" />
+        <text class="wave-text" dy="6">
+          <textPath id="tpTop" href="#wavePathTop" startOffset="0%">
+            CONVERSION WEB STUDIO  ✦  PREVIEW BEFORE YOU PAY  ✦  48-HOUR LAUNCH  ✦  NO AGENCY RETAINERS  ✦  CONVERSION WEB STUDIO  ✦  PREVIEW BEFORE YOU PAY  ✦  48-HOUR LAUNCH  ✦  NO AGENCY RETAINERS  ✦  CONVERSION WEB STUDIO  ✦  PREVIEW BEFORE YOU PAY  ✦
+          </textPath>
+        </text>
+      </svg>
+    </div>
+
+    <!-- 4-Industry Visual Carousel -->
+    <section class="sec" id="work">
+      <div class="shell">
+        <div class="sec-head reveal">
+          <div>
+            <h2 class="sec-title">Different industries,<br>one unmistakable standard.</h2>
+          </div>
+          <div style="display:flex;align-items:center;gap:18px;flex-wrap:wrap;">
+            <p class="sec-sub">Built for local businesses whose real work looks far better than their current website.</p>
+            <div class="arrow-controls">
+              <button type="button" class="round-arrow" id="slidePrev" aria-label="Scroll left">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="m15 18-6-6 6-6"/></svg>
+              </button>
+              <button type="button" class="round-arrow" id="slideNext" aria-label="Scroll right">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="m9 18 6-6-6-6"/></svg>
+              </button>
+            </div>
+          </div>
         </div>
 
-        <div class="cases-grid">
-          <article class="case-card">
-            <div class="case-media">
-              <img src="/assets/hero-detailing.jpg" alt="Luxury automotive ceramic coating and PPF studio" width="1344" height="756" loading="lazy">
+        <div class="showcase-track reveal" id="showcaseTrack">
+          <article class="show-card">
+            <div class="show-photo">
+              <img src="/assets/hero-detailing.jpg" alt="Porsche 911 GT3 inside a dark concrete automotive detailing bay" width="1344" height="756" loading="lazy">
+              <span class="show-pill">Auto Detailing &amp; PPF</span>
             </div>
-            <div class="case-body">
-              <span class="case-trade">Automotive Protection</span>
-              <h3>Detailing, Ceramic &amp; PPF Studios</h3>
-              <p>Dark showroom presentation paired with a 20-second vehicle estimator so Porsche, Tesla, and truck owners price packages on mobile.</p>
-              <div class="case-foot">
-                <span>Typical job: $1,200 – $6,500</span>
-                <button type="button" class="case-try" data-jump="detailing">Test estimator &rarr;</button>
+            <div class="show-body">
+              <h3>Exotic &amp; Ceramic Studios</h3>
+              <p>Dark showroom framing paired with a 20-second vehicle configurator so drivers price ceramic, tint, and PPF right from mobile.</p>
+              <div class="show-foot">
+                <span>$1,200 – $6,500 jobs</span>
+                <button type="button" class="show-btn" data-jump="detailing">Test demo &rarr;</button>
               </div>
             </div>
           </article>
 
-          <article class="case-card">
-            <div class="case-media">
+          <article class="show-card">
+            <div class="show-photo">
               <img src="/assets/case-garage.jpg" alt="Modern 3-car residential garage with glossy polyaspartic flake floor" width="1344" height="756" loading="lazy">
+              <span class="show-pill">Epoxy &amp; Concrete</span>
             </div>
-            <div class="case-body">
-              <span class="case-trade">Concrete Coatings</span>
-              <h3>Epoxy &amp; Polyaspartic Floor Installers</h3>
-              <p>Put real finished 2-car and 3-car garages front and center with an interactive square-foot range calculator that filters out tire-kickers.</p>
-              <div class="case-foot">
-                <span>Typical job: $2,500 – $8,500</span>
-                <button type="button" class="case-try" data-jump="epoxy">Test estimator &rarr;</button>
+            <div class="show-body">
+              <h3>Garage &amp; Floor Coatings</h3>
+              <p>Showcase real glossy 2-car and 3-car garage installs above the fold with an instant square-foot ballpark range calculator.</p>
+              <div class="show-foot">
+                <span>$2,500 – $9,500 jobs</span>
+                <button type="button" class="show-btn" data-jump="epoxy">Test demo &rarr;</button>
               </div>
             </div>
           </article>
 
-          <article class="case-card">
-            <div class="case-media">
-              <img src="/assets/case-outdoor.jpg" alt="Multi-level custom composite deck and illuminated stone firepit patio at twilight" width="1344" height="756" loading="lazy">
+          <article class="show-card">
+            <div class="show-photo">
+              <img src="/assets/case-outdoor.jpg" alt="Multi-level composite deck and illuminated stone firepit patio at twilight" width="1344" height="756" loading="lazy">
+              <span class="show-pill">Decks, Pools &amp; Stone</span>
             </div>
-            <div class="case-body">
-              <span class="case-trade">Outdoor Living &amp; Remodeling</span>
-              <h3>Custom Decks, Pavers &amp; Refinishing</h3>
-              <p>Architectural photography layouts that justify premium estimates and capture qualified homeowners straight from their phone.</p>
-              <div class="case-foot">
-                <span>Typical job: $8,000 – $35,000+</span>
-                <button type="button" class="case-try" data-jump="decks">Test estimator &rarr;</button>
+            <div class="show-body">
+              <h3>Outdoor Living &amp; Remodeling</h3>
+              <p>Architectural photography layouts that justify $15k–$45k bids and pre-qualify serious homeowners before your site visit.</p>
+              <div class="show-foot">
+                <span>$10,000 – $45,000+ jobs</span>
+                <button type="button" class="show-btn" data-jump="decks">Test demo &rarr;</button>
+              </div>
+            </div>
+          </article>
+
+          <article class="show-card">
+            <div class="show-photo">
+              <img src="/assets/case-hospitality.jpg" alt="Modern minimalist specialty coffee bar and boutique restaurant interior" width="1344" height="756" loading="lazy">
+              <span class="show-pill">Hospitality &amp; Dining</span>
+            </div>
+            <div class="show-body">
+              <h3>Specialty Cafés, Roasters &amp; Dining</h3>
+              <p>Bold brand-forward web experiences with interactive catering/private-event estimators, menus, and multi-location showcases.</p>
+              <div class="show-foot">
+                <span>Brand + Events</span>
+                <button type="button" class="show-btn" data-jump="hospitality">Test demo &rarr;</button>
               </div>
             </div>
           </article>
@@ -566,46 +733,49 @@
     </section>
 
     <!-- Live Interactive Trade Estimator -->
-    <section class="section" id="estimator">
-      <div class="wrap">
-        <div class="sec-head">
-          <h2>Turn mobile browsers into pre-qualified leads in 20 seconds.</h2>
-          <p>Every Northcraft site ships with a custom estimator calibrated to your real pricing—try switching trades below.</p>
-        </div>
-
-        <div class="est-tabs" role="tablist" aria-label="Trade estimator demo">
-          <button type="button" class="est-tab is-active" data-trade="detailing" role="tab" aria-selected="true">Detailing &amp; PPF</button>
-          <button type="button" class="est-tab" data-trade="epoxy" role="tab" aria-selected="false">Epoxy Garages</button>
-          <button type="button" class="est-tab" data-trade="decks" role="tab" aria-selected="false">Decks &amp; Patios</button>
-        </div>
-
-        <div class="est-shell">
-          <div class="est-controls">
-            <div class="est-group">
-              <span class="est-label" id="lbl1">Vehicle size</span>
-              <div class="opt-list" id="grp1"></div>
-            </div>
-            <div class="est-group">
-              <span class="est-label" id="lbl2">Service package</span>
-              <div class="opt-list" id="grp2"></div>
-            </div>
+    <section class="sec" id="estimator" style="padding-top:20px;">
+      <div class="shell">
+        <div class="est-box reveal">
+          <div class="est-top">
+            <h2>Test the 20-second estimator we embed into your build.</h2>
+            <p style="color:var(--muted-light);max-width:410px;font-size:15.5px;">Customers tap two options on their phone, see a realistic price range, and send you a pre-qualified inquiry.</p>
           </div>
 
-          <div class="est-output">
-            <div>
-              <div class="out-kicker">Instant ballpark estimate</div>
-              <div class="out-price" id="outPrice">$1,900 – $2,550</div>
-              <div class="out-meta" id="outSel"></div>
-              <div class="out-meta" id="outTurn"></div>
+          <div class="trade-bar" role="tablist" aria-label="Estimator industries">
+            <button type="button" class="trade-pill is-active" data-trade="detailing" role="tab" aria-selected="true">Detailing &amp; PPF</button>
+            <button type="button" class="trade-pill" data-trade="epoxy" role="tab" aria-selected="false">Epoxy Garages</button>
+            <button type="button" class="trade-pill" data-trade="decks" role="tab" aria-selected="false">Decks &amp; Pools</button>
+            <button type="button" class="trade-pill" data-trade="hospitality" role="tab" aria-selected="false">Catering &amp; Events</button>
+          </div>
+
+          <div class="est-grid">
+            <div class="est-left">
+              <div class="grp">
+                <span class="grp-lbl" id="lbl1">Vehicle size</span>
+                <div class="chips" id="grp1"></div>
+              </div>
+              <div class="grp">
+                <span class="grp-lbl" id="lbl2">Service package</span>
+                <div class="chips" id="grp2"></div>
+              </div>
             </div>
-            <div>
-              <button type="button" class="btn-primary" id="simBtn" style="width:100%;justify-content:center;">
-                <span>Simulate incoming lead alert</span>
-                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
-              </button>
-              <div class="alert-card" id="alertCard" role="status" aria-live="polite">
-                <strong>New Website Lead Received</strong>
-                <span id="alertBody"></span>
+
+            <div class="est-right">
+              <div>
+                <div class="price-lbl">Instant customer range</div>
+                <div class="price-big" id="outPrice">$1,900 – $2,550</div>
+                <div class="price-meta" id="outSel"></div>
+                <div class="price-meta" id="outTurn"></div>
+              </div>
+              <div>
+                <button type="button" class="btn-yellow" id="simBtn" style="width:100%;justify-content:center;">
+                  <span>Simulate incoming lead alert</span>
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
+                </button>
+                <div class="sim-alert" id="simAlert" role="status" aria-live="polite">
+                  <strong>Lead Delivered to Your Inbox</strong>
+                  <span id="simText"></span>
+                </div>
               </div>
             </div>
           </div>
@@ -613,76 +783,191 @@
       </div>
     </section>
 
-    <!-- 3-Step Zero-Risk Process -->
-    <section class="section" id="process">
-      <div class="wrap">
-        <div class="sec-head">
-          <h2>Preview your upgraded site first. Zero risk.</h2>
-          <p>No long discovery calls, no vague wireframes, and no retainers locking you in.</p>
+    <!-- Meren-Style Bento Story & Process Cards -->
+    <section class="sec" id="process">
+      <div class="shell">
+        <div class="sec-head reveal">
+          <h2 class="sec-title">From outdated site<br>to booked calendar.</h2>
+          <p class="sec-sub">Zero lengthy discovery calls. You see a working concept built around your real work before paying a cent.</p>
         </div>
 
-        <div class="steps-grid">
-          <div class="step-col">
-            <span class="step-num">01</span>
-            <h3>Private concept on your photos</h3>
-            <p>We review your current site, pull your real project shots and services, and send you a private mobile-ready concept to tap through on your phone.</p>
-          </div>
-          <div class="step-col">
-            <span class="step-num">02</span>
-            <h3>Calibrated to your numbers</h3>
-            <p>If you like the direction, we unlock the full build on staging, tune the estimator to your exact prices, and wire instant lead routing to your inbox.</p>
-          </div>
-          <div class="step-col">
-            <span class="step-num">03</span>
-            <h3>Live on your domain in 48 hours</h3>
-            <p>Once you approve every section, we handle the domain switch, HTTPS certificate, and mobile speed checks—you own 100% of the finished site.</p>
-          </div>
+        <div class="bento-grid reveal">
+          <article class="bento-card">
+            <span class="bento-tag">01 · Private Preview</span>
+            <div>
+              <h3>See it on your phone first</h3>
+              <p>We audit your current website, pull your actual project photography and services, and build a private mobile-ready concept you can test live.</p>
+            </div>
+          </article>
+
+          <article class="bento-card is-light">
+            <span class="bento-tag">02 · Exact Calibration</span>
+            <div>
+              <h3>Your real pricing &amp; routing</h3>
+              <p>Once you like the direction, we unlock staging, dial the quote estimator to your exact prices, and wire instant lead notifications straight to your inbox.</p>
+            </div>
+          </article>
+
+          <article class="bento-card">
+            <span class="bento-tag">03 · Clean Launch</span>
+            <div>
+              <h3>Live on your domain fast</h3>
+              <p>After your final sign-off, we handle DNS cutover, HTTPS security, and mobile speed verification. You own 100% of the site with zero lock-in.</p>
+            </div>
+          </article>
         </div>
       </div>
     </section>
 
-    <!-- Flat Pricing -->
-    <section class="section" id="pricing">
-      <div class="wrap">
-        <div class="pricing-wrap">
-          <div>
-            <h2>One extra booked job pays for the entire site 3&times; to 10&times; over.</h2>
-            <p class="pricing-sub">Simple flat-rate production built for owner-operated US contractors and studios.</p>
-            <ul class="feat-list">
-              <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M20 6 9 17l-5-5"/></svg><span>Custom mobile-first visual redesign</span></li>
-              <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M20 6 9 17l-5-5"/></svg><span>Interactive 20-second quote estimator</span></li>
-              <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M20 6 9 17l-5-5"/></svg><span>Instant email &amp; mobile lead delivery</span></li>
-              <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M20 6 9 17l-5-5"/></svg><span>One-tap calling &amp; local SEO structure</span></li>
-              <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M20 6 9 17l-5-5"/></svg><span>Clean 48-hour launch on your domain</span></li>
-              <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M20 6 9 17l-5-5"/></svg><span>Zero monthly agency retainers</span></li>
-            </ul>
-          </div>
+    <!-- 2-Tier Pricing Anchor ($590 Launch vs $1,490 Flagship) -->
+    <section class="sec" id="pricing" style="padding-top:16px;">
+      <div class="shell">
+        <div class="sec-head reveal">
+          <h2 class="sec-title">Flat-rate builds.<br>Zero agency bloat.</h2>
+          <p class="sec-sub">Pick the tier that fits your business stage. Every build splits 50/50 so you only pay the balance after approving staging.</p>
+        </div>
 
-          <div class="offer-card">
-            <div class="offer-price">
-              <span class="offer-num">$590</span>
-              <span class="offer-unit">flat build</span>
+        <div class="tiers-grid reveal">
+          <article class="tier-card">
+            <div class="tier-head">
+              <span class="tier-badge">Most Popular · Local Pros</span>
+              <span class="tier-turn">48-hour launch</span>
             </div>
-            <p class="offer-terms">Split 50/50: <strong>$295 deposit</strong> to unlock on private staging, and <strong>$295</strong> only after final approval (or <strong>$490</strong> paid upfront).</p>
-            <div class="offer-btns">
-              <a class="btn-primary" style="justify-content:center;" href="mailto:alex@northcraftsites.com?subject=Private%20Website%20Preview%20Request">Email Alex for a preview</a>
-              <button type="button" class="btn-dark" id="copyBtn">Copy alex@northcraftsites.com</button>
-              <div class="copy-msg" id="copyMsg" role="status" aria-live="polite"></div>
+            <h3 class="tier-name">Conversion Landing &amp; Estimator</h3>
+            <div class="tier-price">$590 <span>flat one-time</span></div>
+            <p class="tier-desc">Built for independent detailing shops, concrete installers, and local contractors who need an immediate 10&times; upgrade that converts mobile traffic.</p>
+            <ul class="tier-list">
+              <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6"><path d="M20 6 9 17l-5-5"/></svg><span>Bespoke single-page redesign on your real photos</span></li>
+              <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6"><path d="M20 6 9 17l-5-5"/></svg><span>Custom 20-second interactive quote estimator</span></li>
+              <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6"><path d="M20 6 9 17l-5-5"/></svg><span>Direct lead delivery + one-tap mobile calling</span></li>
+              <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6"><path d="M20 6 9 17l-5-5"/></svg><span>50/50 split ($295 deposit, $295 on approval, or $490 upfront)</span></li>
+            </ul>
+            <div class="tier-foot">
+              <a class="btn-yellow" style="justify-content:center;" href="mailto:alex@northcraftsites.com?subject=Conversion%20Landing%20Preview%20(%24590)">Request a free preview &rarr;</a>
             </div>
-          </div>
+          </article>
+
+          <article class="tier-card is-dark">
+            <div class="tier-head">
+              <span class="tier-badge">Multi-Location &amp; Flagship</span>
+              <span class="tier-turn">5-day turnaround</span>
+            </div>
+            <h3 class="tier-name">Full Brand &amp; Multi-Page Studio</h3>
+            <div class="tier-price">$1,490 <span>flat one-time</span></div>
+            <p class="tier-desc">Engineered for multi-location studios, luxury pool/deck builders, and boutique restaurants &amp; cafés wanting standout art direction and local SEO scale.</p>
+            <ul class="tier-list">
+              <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6"><path d="M20 6 9 17l-5-5"/></svg><span>Up to 6 custom pages (Home, Services, Gallery, Locations, About, Quote)</span></li>
+              <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6"><path d="M20 6 9 17l-5-5"/></svg><span>Bespoke scroll choreography, brand styling &amp; motion polish</span></li>
+              <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6"><path d="M20 6 9 17l-5-5"/></svg><span>Multi-service interactive estimator or menu/event booking flow</span></li>
+              <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6"><path d="M20 6 9 17l-5-5"/></svg><span>Local SEO schema, city-page structure &amp; Core Web Vitals QA</span></li>
+            </ul>
+            <div class="tier-foot">
+              <a class="btn-yellow" style="justify-content:center;" href="mailto:alex@northcraftsites.com?subject=Flagship%20Studio%20Build%20(%241%2C490)">Start a flagship concept &rarr;</a>
+            </div>
+          </article>
         </div>
       </div>
     </section>
   </main>
 
-  <footer class="site-footer">
-    <div class="wrap foot-bar">
-      <span>Northcraft Sites &mdash; Conversion web studio for US trades &amp; automotive shops</span>
-      <a class="foot-mail" href="mailto:alex@northcraftsites.com">alex@northcraftsites.com</a>
+  <!-- Monumental Sculpted Dark Footer with Sweeping Yellow Ribbon -->
+  <footer class="footer-shell">
+    <div class="shell">
+      <div class="foot-grid">
+        <div>
+          <div class="foot-brand">NORTHCRAFT<br>SITES</div>
+          <p class="foot-note">High-converting websites &amp; interactive estimators for US contractors, automotive studios, and specialty hospitality brands.</p>
+        </div>
+        <div class="foot-col">
+          <h4>Turnaround</h4>
+          <div class="foot-big-num">48 HOURS</div>
+          <p style="color:var(--muted-light);margin-top:6px;font-size:14.5px;">Async workflow · No pitch calls required</p>
+        </div>
+        <div class="foot-col">
+          <h4>Direct Studio Email</h4>
+          <a class="foot-mail" href="mailto:alex@northcraftsites.com">ALEX@NORTHCRAFTSITES.COM</a>
+          <div>
+            <button type="button" class="foot-copy-btn" id="copyMailBtn">Copy email address</button>
+            <span class="copy-ok" id="copyOk" role="status" aria-live="polite"></span>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="wave-band" style="margin:0 0 12px;" aria-hidden="true">
+      <svg class="wave-svg" viewBox="0 0 1440 150" preserveAspectRatio="none">
+        <defs>
+          <path id="wavePathBot" d="M -60 40 C 260 145, 580 15, 920 96 C 1180 150, 1340 55, 1520 82" />
+        </defs>
+        <use href="#wavePathBot" class="wave-path-bg" />
+        <text class="wave-text" dy="6">
+          <textPath id="tpBot" href="#wavePathBot" startOffset="0%">
+            PREVIEW BEFORE YOU PAY  ✦  ALEX@NORTHCRAFTSITES.COM  ✦  BUILT TO CONVERT  ✦  PREVIEW BEFORE YOU PAY  ✦  ALEX@NORTHCRAFTSITES.COM  ✦  BUILT TO CONVERT  ✦  PREVIEW BEFORE YOU PAY  ✦  ALEX@NORTHCRAFTSITES.COM  ✦
+          </textPath>
+        </text>
+      </svg>
+    </div>
+
+    <div class="shell">
+      <div class="foot-bottom">
+        <span>&copy; 2026 Northcraft Sites · All rights reserved</span>
+        <span>Private client concept previews open directly via their individual link</span>
+      </div>
     </div>
   </footer>
 
   <script>
+    document.documentElement.classList.add('js-ready');
+
+    // 1. Scroll-triggered reveals (Jakub Krehel smooth production polish)
+    (function () {
+      const els = document.querySelectorAll('.reveal');
+      if ('IntersectionObserver' in window) {
+        const io = new IntersectionObserver(function (entries) {
+          entries.forEach(function (e) {
+            if (e.isIntersecting) {
+              e.target.classList.add('is-in');
+              io.unobserve(e.target);
+            }
+          });
+        }, { threshold: 0.08 });
+        els.forEach(function (el) { io.observe(el); });
+      } else {
+        els.forEach(function (el) { el.classList.add('is-in'); });
+      }
+    })();
+
+    // 2. Smooth continuous SVG curved ribbon drift (exact loop wrap, respects prefers-reduced-motion)
+    (function () {
+      if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+      const t1 = document.getElementById('tpTop');
+      const t2 = document.getElementById('tpBot');
+      let p1 = 0;
+      let p2 = 0;
+      function tick() {
+        p1 -= 0.018;
+        p2 -= 0.015;
+        if (p1 <= -40) p1 += 40;
+        if (p2 <= -37.5) p2 += 37.5;
+        if (t1) t1.setAttribute('startOffset', p1.toFixed(3) + '%');
+        if (t2) t2.setAttribute('startOffset', p2.toFixed(3) + '%');
+        requestAnimationFrame(tick);
+      }
+      requestAnimationFrame(tick);
+    })();
+
+    // 3. Showcase horizontal carousel arrows
+    (function () {
+      const track = document.getElementById('showcaseTrack');
+      document.getElementById('slidePrev').onclick = function () {
+        track.scrollBy({ left: -440, behavior: 'smooth' });
+      };
+      document.getElementById('slideNext').onclick = function () {
+        track.scrollBy({ left: 440, behavior: 'smooth' });
+      };
+    })();
+
+    // 4. Interactive 4-Industry Live Estimator
     (function () {
       const TRADES = {
         detailing: {
@@ -705,26 +990,40 @@
           o1: [
             { label: '2-Car Garage (~440 sq ft)', mult: 1.0 },
             { label: '3-Car Garage (~660 sq ft)', mult: 1.45 },
-            { label: 'Shop / Basement (900+ sq ft)', mult: 1.95 }
+            { label: 'Shop / Commercial (900+ sq ft)', mult: 1.95 }
           ],
           o2: [
             { label: 'Full-Broadcast Polyaspartic', low: 2650, high: 3400, time: '1-day installation' },
             { label: 'Designer Metallic Epoxy', low: 3600, high: 4900, time: '2–3 day installation' },
-            { label: 'Commercial Heavy-Duty', low: 2400, high: 3100, time: '1–2 day installation' }
+            { label: 'Patio / Driveway Coating', low: 2100, high: 2950, time: '1-day installation' }
           ]
         },
         decks: {
           l1: 'Project footprint',
-          l2: 'Material & scope',
+          l2: 'Outdoor scope',
           o1: [
             { label: 'Standard (250–400 sq ft)', mult: 1.0 },
             { label: 'Large Entertaining (450–650 sq ft)', mult: 1.5 },
-            { label: 'Multi-Level Custom (700+ sq ft)', mult: 2.1 }
+            { label: 'Multi-Level / Full Backyard', mult: 2.1 }
           ],
           o2: [
             { label: 'Composite Decking', low: 12500, high: 17500, time: '5–7 day build' },
             { label: 'Paver Patio + Firepit', low: 11000, high: 16200, time: '4–6 day build' },
-            { label: 'Covered Pergola + Patio', low: 16500, high: 23500, time: '7–10 day build' }
+            { label: 'Pool Plaster & Tile Remodel', low: 10500, high: 15800, time: '5–8 day build' }
+          ]
+        },
+        hospitality: {
+          l1: 'Guest count',
+          l2: 'Catering / Event experience',
+          o1: [
+            { label: '30–60 Guests', mult: 1.0 },
+            { label: '60–120 Guests', mult: 1.75 },
+            { label: '120–250 Guests', mult: 2.9 }
+          ],
+          o2: [
+            { label: 'Mobile Espresso & Pastry Bar', low: 950, high: 1450, time: '2-hour full barista service' },
+            { label: 'Private Dining Buyout', low: 3200, high: 4800, time: 'Evening event + curated menu' },
+            { label: 'Corporate Coffee Subscription', low: 650, high: 1100, time: 'Weekly roasted bean delivery' }
           ]
         }
       };
@@ -740,8 +1039,8 @@
       const outPrice = document.getElementById('outPrice');
       const outSel = document.getElementById('outSel');
       const outTurn = document.getElementById('outTurn');
-      const alertCard = document.getElementById('alertCard');
-      const alertBody = document.getElementById('alertBody');
+      const simAlert = document.getElementById('simAlert');
+      const simText = document.getElementById('simText');
 
       function fmt(n) {
         return '$' + (Math.round(n / 25) * 25).toLocaleString('en-US');
@@ -751,8 +1050,8 @@
         trade = key;
         s1 = 0;
         s2 = key === 'detailing' ? 1 : 0;
-        alertCard.classList.remove('is-open');
-        document.querySelectorAll('.est-tab').forEach(function (t) {
+        simAlert.classList.remove('is-open');
+        document.querySelectorAll('.trade-pill').forEach(function (t) {
           const on = t.dataset.trade === trade;
           t.classList.toggle('is-active', on);
           t.setAttribute('aria-selected', on ? 'true' : 'false');
@@ -770,17 +1069,17 @@
         cfg.o1.forEach(function (o, i) {
           const b = document.createElement('button');
           b.type = 'button';
-          b.className = 'opt-btn' + (i === s1 ? ' is-active' : '');
+          b.className = 'chip' + (i === s1 ? ' is-active' : '');
           b.textContent = o.label;
-          b.onclick = function () { s1 = i; alertCard.classList.remove('is-open'); render(); };
+          b.onclick = function () { s1 = i; simAlert.classList.remove('is-open'); render(); };
           grp1.appendChild(b);
         });
         cfg.o2.forEach(function (o, i) {
           const b = document.createElement('button');
           b.type = 'button';
-          b.className = 'opt-btn' + (i === s2 ? ' is-active' : '');
+          b.className = 'chip' + (i === s2 ? ' is-active' : '');
           b.textContent = o.label;
-          b.onclick = function () { s2 = i; alertCard.classList.remove('is-open'); render(); };
+          b.onclick = function () { s2 = i; simAlert.classList.remove('is-open'); render(); };
           grp2.appendChild(b);
         });
 
@@ -788,28 +1087,28 @@
         const o2 = cfg.o2[s2];
         outPrice.textContent = fmt(o2.low * o1.mult) + ' – ' + fmt(o2.high * o1.mult);
         outSel.textContent = o1.label + ' + ' + o2.label;
-        outTurn.textContent = 'Typical turnaround: ' + o2.time;
+        outTurn.textContent = o2.time;
       }
 
-      document.querySelectorAll('.est-tab').forEach(function (t) {
+      document.querySelectorAll('.trade-pill').forEach(function (t) {
         t.onclick = function () { setTrade(t.dataset.trade); };
       });
-      document.querySelectorAll('[data-jump]').forEach(function (btn) {
-        btn.onclick = function () {
-          setTrade(btn.dataset.jump);
+      document.querySelectorAll('[data-jump]').forEach(function (b) {
+        b.onclick = function () {
+          setTrade(b.dataset.jump);
           document.getElementById('estimator').scrollIntoView({ behavior: 'smooth' });
         };
       });
       document.getElementById('simBtn').onclick = function () {
         const cfg = TRADES[trade];
-        alertBody.textContent = cfg.o1[s1].label + ' / ' + cfg.o2[s2].label + ' (' + outPrice.textContent + '). Customer phone, name, and selections delivered straight to your inbox.';
-        alertCard.classList.add('is-open');
+        simText.textContent = cfg.o1[s1].label + ' / ' + cfg.o2[s2].label + ' (' + outPrice.textContent + '). Customer name, phone, and selections sent straight to your inbox.';
+        simAlert.classList.add('is-open');
       };
-      document.getElementById('copyBtn').onclick = function () {
+      document.getElementById('copyMailBtn').onclick = function () {
         if (navigator.clipboard) navigator.clipboard.writeText('alex@northcraftsites.com');
-        const msg = document.getElementById('copyMsg');
-        msg.textContent = 'Copied alex@northcraftsites.com';
-        setTimeout(function () { msg.textContent = ''; }, 2400);
+        const ok = document.getElementById('copyOk');
+        ok.textContent = 'Copied!';
+        setTimeout(function () { ok.textContent = ''; }, 2400);
       };
 
       render();
