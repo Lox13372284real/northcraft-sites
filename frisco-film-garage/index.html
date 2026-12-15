@@ -1,0 +1,311 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="robots" content="noindex, nofollow, noarchive">
+  <title>Frisco Film Garage — Private Studio Website &amp; Package Configurator Preview</title>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%230D1015'/%3E%3Ctext x='16' y='22' text-anchor='middle' font-family='sans-serif' font-size='18' fill='%2360A5FA'%3E%E2%97%86%3C/text%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Outfit:wght@500;600;700&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --bg: #0D1015; --surface: #141922; --surface-2: #1B222E; --ink: #F5F7FA;
+      --muted: #9AA6B5; --line: #263040; --focus: #60A5FA; --btn-bg: #F5F7FA; --btn-ink: #0D1015; --ok: #4ADE80;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    html { scroll-behavior: smooth; }
+    body { font-family: 'Inter', -apple-system, sans-serif; background: var(--bg); color: var(--ink); line-height: 1.55; -webkit-font-smoothing: antialiased; }
+    h1, h2, h3 { font-family: 'Outfit', -apple-system, sans-serif; letter-spacing: -0.02em; line-height: 1.12; }
+    .container { width: 100%; max-width: 1120px; margin: 0 auto; padding: 0 20px; }
+    .preview-ribbon { background: #080A0E; color: #CBD5E1; font-size: 13px; padding: 10px 0; border-bottom: 1px solid var(--line); }
+    .preview-ribbon-inner { display: flex; justify-content: space-between; align-items: center; gap: 12px; flex-wrap: wrap; }
+    .preview-ribbon a { color: var(--focus); text-decoration: none; font-weight: 600; }
+    .audit-strip { background: #131E31; border-bottom: 1px solid #1E3A5F; color: #DBEAFE; font-size: 13.5px; padding: 10px 0; }
+    .site-header { background: rgba(13, 16, 21, 0.92); backdrop-filter: blur(10px); border-bottom: 1px solid var(--line); position: sticky; top: 0; z-index: 30; }
+    .header-inner { display: flex; justify-content: space-between; align-items: center; min-height: 68px; gap: 16px; }
+    .brand-name { font-family: 'Outfit', sans-serif; font-weight: 700; font-size: 19px; color: var(--ink); text-decoration: none; }
+    .brand-loc { display: block; font-size: 12.5px; color: var(--muted); font-family: 'Inter', sans-serif; font-weight: 400; }
+    .header-actions { display: flex; align-items: center; gap: 14px; }
+    .phone-link { color: var(--ink); text-decoration: none; font-weight: 500; font-size: 14.5px; font-variant-numeric: tabular-nums; }
+    .btn { display: inline-flex; align-items: center; justify-content: center; padding: 11px 18px; border-radius: 6px; font-weight: 600; font-size: 14.5px; text-decoration: none; cursor: pointer; border: 1px solid transparent; transition: opacity 0.15s ease, border-color 0.15s ease; }
+    .btn-primary { background: var(--btn-bg); color: var(--btn-ink); }
+    .btn-primary:hover { opacity: 0.9; }
+    .btn-outline { background: transparent; color: var(--ink); border-color: var(--line); }
+    .btn-outline:hover { border-color: var(--ink); }
+
+    .wm-overlay {
+      position: absolute; inset: 0; pointer-events: none; z-index: 5;
+      background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='260' height='150' viewBox='0 0 260 150'%3E%3Ctext x='50%25' y='50%25' dominant-baseline='middle' text-anchor='middle' transform='rotate(-24 130 75)' fill='%23FFFFFF' fill-opacity='0.14' font-family='Inter,Arial,sans-serif' font-size='13' font-weight='700' letter-spacing='2'%3ECONCEPT PREVIEW%3C/text%3E%3C/svg%3E"); background-repeat: repeat;
+    }
+    .wm-badge {
+      position: absolute; right: 10px; bottom: 10px; z-index: 6; pointer-events: none;
+      background: rgba(8, 10, 14, 0.82); color: #E2E8F0; font-size: 11.5px; font-weight: 500;
+      padding: 4px 9px; border-radius: 4px; border: 1px solid rgba(255,255,255,0.12); backdrop-filter: blur(4px);
+    }
+
+    .hero { padding: 52px 0 46px; border-bottom: 1px solid var(--line); }
+    .hero-grid { display: grid; grid-template-columns: 1.05fr 0.95fr; gap: 40px; align-items: center; }
+    .rating-pill { display: inline-flex; align-items: center; gap: 8px; font-size: 13.5px; font-weight: 500; color: var(--ink); background: var(--surface); border: 1px solid var(--line); padding: 6px 12px; border-radius: 6px; margin-bottom: 18px; }
+    .rating-pill .stars { color: #FBBF24; letter-spacing: 1px; }
+    .hero h1 { font-size: clamp(32px, 4.4vw, 48px); font-weight: 700; margin-bottom: 16px; max-width: 17ch; }
+    .hero-sub { font-size: 16.5px; color: var(--muted); max-width: 50ch; margin-bottom: 26px; }
+    .hero-ctas { display: flex; flex-wrap: wrap; gap: 12px; margin-bottom: 22px; }
+    .trust-inline { display: flex; flex-wrap: wrap; gap: 18px; font-size: 13.5px; color: var(--muted); padding-top: 16px; border-top: 1px solid var(--line); }
+    .trust-inline strong { color: var(--ink); }
+    .hero-media { position: relative; border-radius: 8px; overflow: hidden; border: 1px solid var(--line); background: var(--surface); aspect-ratio: 4 / 3; }
+    .hero-img { width: 100%; height: 100%; object-fit: cover; display: block; user-select: none; }
+
+    .section { padding: 52px 0; }
+    .section-alt { background: var(--surface); border-top: 1px solid var(--line); border-bottom: 1px solid var(--line); }
+    .section-head { margin-bottom: 26px; max-width: 64ch; }
+    .section-head h2 { font-size: clamp(24px, 3vw, 32px); font-weight: 700; margin-bottom: 8px; }
+    .muted { color: var(--muted); font-size: 15.5px; }
+
+    .calc-shell { position: relative; background: var(--surface); border: 1px solid var(--line); border-radius: 8px; display: grid; grid-template-columns: 1.25fr 0.85fr; overflow: hidden; }
+    .calc-controls { padding: 28px; border-right: 1px solid var(--line); position: relative; z-index: 3; }
+    .calc-group { margin-bottom: 24px; }
+    .calc-group:last-child { margin-bottom: 0; }
+    .calc-label { font-weight: 600; font-size: 14px; color: #CBD5E1; margin-bottom: 10px; }
+    .veh-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 8px; }
+    .veh-btn { text-align: left; padding: 11px 13px; border-radius: 6px; background: var(--bg); border: 1.5px solid var(--line); color: var(--ink); font-size: 13.5px; font-weight: 600; cursor: pointer; }
+    .veh-btn.active { border-color: var(--focus); background: #142238; }
+    .pkg-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
+    .pkg-opt { text-align: left; padding: 13px 14px; border-radius: 6px; background: var(--bg); border: 1.5px solid var(--line); cursor: pointer; }
+    .pkg-opt.active { border-color: var(--focus); background: #142238; }
+    .pkg-opt strong { display: block; color: var(--ink); font-size: 14px; margin-bottom: 3px; }
+    .pkg-opt span { display: block; color: var(--muted); font-size: 12.5px; line-height: 1.35; }
+    .addon-list { display: flex; flex-wrap: wrap; gap: 8px; }
+    .addon-chip { padding: 8px 12px; border-radius: 6px; background: var(--bg); border: 1px solid var(--line); color: var(--ink); font-size: 13px; cursor: pointer; }
+    .addon-chip.active { border-color: var(--focus); background: #142238; font-weight: 600; }
+
+    .calc-summary { padding: 28px; background: #0A0D12; position: relative; z-index: 3; display: flex; flex-direction: column; justify-content: space-between; gap: 20px; }
+    .est-caption { font-size: 13px; color: var(--muted); margin-bottom: 6px; }
+    .est-range { font-family: 'Outfit', sans-serif; font-size: clamp(30px, 3.4vw, 40px); font-weight: 700; color: var(--ink); font-variant-numeric: tabular-nums; margin-bottom: 10px; }
+    .est-meta { display: flex; gap: 16px; flex-wrap: wrap; font-size: 13px; color: var(--muted); padding-bottom: 16px; border-bottom: 1px solid var(--line); }
+    .est-meta strong { color: var(--ink); }
+    .lead-sim-title { font-size: 14px; font-weight: 600; color: var(--focus); margin-bottom: 8px; }
+    .sim-input { width: 100%; padding: 10px 12px; border-radius: 6px; border: 1px solid var(--line); background: var(--surface); color: var(--ink); font-size: 14px; margin-bottom: 8px; }
+    .sim-input::placeholder { color: #64748B; }
+    .lead-toast { display: none; margin-top: 12px; padding: 14px; border-radius: 6px; background: #0B2619; border: 1px solid #22C55E; font-size: 13px; color: #DCFCE7; line-height: 1.45; }
+    .lead-toast.show { display: block; }
+    .lead-toast strong { display: block; color: var(--ok); margin-bottom: 4px; }
+
+    .services-list { border: 1px solid var(--line); border-radius: 8px; overflow: hidden; background: var(--bg); }
+    .service-row { display: grid; grid-template-columns: 260px 1fr; gap: 16px; padding: 18px 22px; border-bottom: 1px solid var(--line); align-items: baseline; }
+    .service-row:last-child { border-bottom: none; }
+    .service-name { font-weight: 600; font-size: 15.5px; color: var(--ink); }
+    .service-desc { color: var(--muted); font-size: 14.5px; }
+
+    .gal-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; }
+    .gal-frame { position: relative; aspect-ratio: 4/3; border-radius: 6px; overflow: hidden; border: 1px solid var(--line); background: var(--bg); }
+    .gal-frame img { width: 100%; height: 100%; object-fit: cover; display: block; user-select: none; }
+
+    .reviews-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 18px; }
+    .review-item { background: var(--surface); border: 1px solid var(--line); border-radius: 8px; padding: 22px; display: flex; flex-direction: column; justify-content: space-between; gap: 14px; }
+    .review-stars { color: #FBBF24; font-size: 14px; }
+    .review-quote { font-size: 14.5px; color: var(--ink); }
+    .review-author { font-size: 13px; color: var(--muted); font-weight: 500; }
+
+    .locked-zone { position: relative; padding: 56px 0 72px; border-top: 1px dashed var(--line); background: #090B0F; overflow: hidden; }
+    .blurred-backdrop { filter: blur(6px); opacity: 0.35; pointer-events: none; user-select: none; }
+    .fake-blocks { display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px; }
+    .fake-card { background: var(--surface); border: 1px solid var(--line); border-radius: 8px; padding: 24px; min-height: 180px; }
+    .fake-bar { height: 13px; background: #2D3748; border-radius: 4px; margin-bottom: 12px; width: 70%; }
+    .fake-bar.wide { width: 92%; }
+    .fake-bar.short { width: 45%; }
+
+    .unlock-overlay { position: relative; margin-top: -195px; z-index: 10; }
+    .unlock-card { max-width: 720px; margin: 0 auto; background: var(--surface); border: 1px solid #3B4960; border-radius: 10px; padding: 32px; box-shadow: 0 24px 60px rgba(0,0,0,0.6); }
+    .lock-pill { display: inline-flex; align-items: center; gap: 6px; background: var(--surface-2); border: 1px solid var(--line); color: #E2E8F0; font-weight: 600; font-size: 12.5px; padding: 5px 10px; border-radius: 5px; margin-bottom: 14px; }
+    .unlock-card h2 { font-size: clamp(22px, 3vw, 28px); margin-bottom: 10px; }
+    .unlock-list { list-style: none; margin: 18px 0 22px; display: grid; gap: 9px; font-size: 14.5px; }
+    .unlock-list li::before { content: "✓ "; color: var(--ok); font-weight: 700; }
+    .price-box { display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 14px; background: var(--bg); border: 1px solid var(--line); border-radius: 8px; padding: 16px 20px; margin-bottom: 20px; }
+    .price-main { font-family: 'Outfit', sans-serif; font-size: 28px; font-weight: 700; font-variant-numeric: tabular-nums; }
+    .price-terms { font-size: 13.5px; color: var(--muted); max-width: 44ch; }
+    .unlock-actions { display: flex; flex-wrap: wrap; gap: 12px; margin-bottom: 14px; }
+    .unlock-foot { font-size: 12.5px; color: var(--muted); }
+
+    @media (max-width: 860px) {
+      .hero-grid, .calc-shell, .reviews-grid, .gal-grid, .fake-blocks, .veh-grid, .pkg-grid { grid-template-columns: 1fr; }
+      .calc-controls { border-right: none; border-bottom: 1px solid var(--line); }
+      .service-row { grid-template-columns: 1fr; gap: 4px; }
+      .header-actions .phone-link { display: none; }
+      .header-inner { min-height: 58px; padding: 6px 0; }
+      .brand-name { font-size: 16px; }
+      .header-actions .btn { white-space: nowrap; padding: 9px 12px; font-size: 13px; }
+      .unlock-overlay { margin-top: -310px; }
+      .unlock-card { padding: 24px 20px; }
+    }
+  </style>
+</head>
+<body>
+  <div class="preview-ribbon">
+    <div class="container preview-ribbon-inner">
+      <span>Private studio preview for <strong>Frisco Film Garage</strong> · Active through Dec 21, 2026 · Lower 50% locked</span>
+      <a href="#unlock">Unlock full site for friscofilmgarage.com</a>
+    </div>
+  </div>
+  <div class="audit-strip"><div class="container"><strong>Why this preview was built:</strong> Cleans up the Wix card label bug (&#x27;01 PAINT PROTECTION FILM&#x27; repeated on every service card and duplicated &#x27;04/04&#x27; steps), adds one-tap mobile calling, and introduces instant vehicle estimates.</div></div>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="#" class="brand-name">Frisco Film Garage<span class="brand-loc">Frisco, TX</span></a>
+      <div class="header-actions">
+        <a href="tel:4695905680" class="phone-link">(469) 590-5680</a>
+        <a href="#configurator" class="btn btn-primary">Price my vehicle</a>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="container hero-grid">
+        <div>
+          <div class="rating-pill"><span class="stars">★★★★★</span> <span>4.9 ★ · XPEL PPF, Ceramic &amp; Tint in Frisco, TX</span></div>
+          <h1>XPEL paint protection film, ceramic &amp; tint in Frisco</h1>
+          <p class="hero-sub">Ultimate Plus, Ultimate Fusion, and Stealth PPF alongside Fusion Plus ceramic coatings and XR Plus window tint — now with an instant ballpark estimator so owners book faster.</p>
+          <div class="hero-ctas">
+            <a href="#configurator" class="btn btn-primary">Build a vehicle quote</a>
+            <a href="tel:4695905680" class="btn btn-outline">Call (469) 590-5680</a>
+          </div>
+          <div class="trust-inline">
+            <span><strong>Studio location:</strong> Frisco, TX</span>
+            <span><strong>Package estimator:</strong> Live below</span>
+            <span><strong>Zero friction:</strong> Built for mobile</span>
+          </div>
+        </div>
+        <div class="hero-media"><img src="assets/photo_3.jpg" alt="Frisco Film Garage studio showcase" class="hero-img" loading="eager"><div class="wm-overlay" aria-hidden="true"></div><span class="wm-badge">Preview Proof · Unlocked without watermark</span></div>
+      </div>
+    </section>
+
+    <section class="section" id="configurator">
+      <div class="container">
+        <div class="section-head">
+          <h2>Interactive vehicle protection estimator</h2>
+          <p class="muted">Car owners select their vehicle class and desired protection package to get an instant ballpark price before booking — saving hours of back-and-forth DMs.</p>
+        </div>
+        <div class="calc-shell">
+          <div class="wm-overlay" style="opacity:0.45;" aria-hidden="true"></div>
+          <div class="calc-controls">
+            <div class="calc-group">
+              <div class="calc-label">1. Select vehicle class</div>
+              <div class="veh-grid" id="vehGrid"></div>
+            </div>
+            <div class="calc-group">
+              <div class="calc-label">2. Select protection / detailing package</div>
+              <div class="pkg-grid" id="pkgGrid"></div>
+            </div>
+            <div class="calc-group">
+              <div class="calc-label">3. Add-on upgrades</div>
+              <div class="addon-list" id="addonList"></div>
+            </div>
+          </div>
+
+          <div class="calc-summary">
+            <div>
+              <div class="est-caption">Demo estimate (calibrated to your real menu on launch)</div>
+              <div class="est-range" id="estRange">$850 – $1,200</div>
+              <div class="est-meta">
+                <span>Est. shop time: <strong id="estTime">1–2 Days</strong></span>
+                <span>Vehicle: <strong id="estVeh">Coupe / Sedan</strong></span>
+              </div>
+            </div>
+            <div>
+              <div class="lead-sim-title">Preview how booking leads hit your inbox</div>
+              <input type="text" class="sim-input" id="simCar" placeholder="Year / Make / Model (e.g. 2024 Porsche Macan)">
+              <input type="tel" class="sim-input" id="simPhone" placeholder="Phone number (e.g. 555-0182)">
+              <button type="button" class="btn btn-primary" style="width:100%;" id="simBtn">Preview booking alert</button>
+              <div class="lead-toast" id="leadToast"></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-alt">
+      <div class="container">
+        <div class="section-head">
+          <h2>Services offered at Frisco Film Garage</h2>
+          <p class="muted">Clean, scannable package hierarchy built for mobile visitors searching Frisco, TX.</p>
+        </div>
+        <div class="services-list">
+        <div class="service-row">
+          <div class="service-name">XPEL Paint Protection Film</div>
+          <div class="service-desc">Ultimate Plus, Ultimate Fusion, Stealth, Color, and Armor coverage (Partial Front, Full Front, or Full Vehicle).</div>
+        </div>
+
+        <div class="service-row">
+          <div class="service-name">XPEL Fusion Plus Ceramic Coating</div>
+          <div class="service-desc">Classic (4-year), Premium (8-year), and Satin coatings engineered to lock in gloss and simplify maintenance.</div>
+        </div>
+
+        <div class="service-row">
+          <div class="service-name">XPEL Window Tint &amp; Windshield Film</div>
+          <div class="service-desc">CS, HP, XR Black, and XR Plus infrared heat-blocking tint plus protective windshield film.</div>
+        </div>
+
+        <div class="service-row">
+          <div class="service-name">Existing Film Removal</div>
+          <div class="service-desc">Safe adhesive-free removal of aging tint or clear bra starting at $100/hr.</div>
+        </div></div>
+      </div>
+    </section>
+
+    
+    
+
+    <section class="locked-zone" id="unlock">
+      <div class="container">
+        <div class="blurred-backdrop" aria-hidden="true">
+          <div class="fake-blocks">
+            <div class="fake-card"><div class="fake-bar"></div><div class="fake-bar wide"></div><div class="fake-bar short"></div></div>
+            <div class="fake-card"><div class="fake-bar"></div><div class="fake-bar wide"></div><div class="fake-bar short"></div></div>
+            <div class="fake-card"><div class="fake-bar"></div><div class="fake-bar wide"></div><div class="fake-bar short"></div></div>
+          </div>
+        </div>
+        <div class="unlock-overlay">
+          <div class="unlock-card">
+            <div class="lock-pill">🔒 Remaining 50% + live booking backend locked in preview</div>
+            <h2>Launch this on friscofilmgarage.com in 48 hours</h2>
+            <p class="muted">The remaining half — full paint-gloss gallery, package comparison matrix, local SEO service pages, watermark removal, and live quote-to-inbox routing — unlocks and maps directly to your exact shop pricing.</p>
+            <ul class="unlock-list">
+              <li>Remove preview banner &amp; watermarks; unlock full showroom-grade mobile site (95+ speed)</li>
+              <li>Lock in your exact package pricing &amp; vehicle tiers inside the configurator</li>
+              <li>Deploy cleanly on <strong>friscofilmgarage.com</strong> with SSL (zero downtime to your current site)</li>
+              <li>One round of photo, wording, or package edits included</li>
+            </ul>
+            <div class="price-box">
+              <div>
+                <div class="price-main">$590 flat</div>
+                <div style="font-size:13px; color:var(--ok); font-weight:600;">Or $490 if paid upfront</div>
+              </div>
+              <div class="price-terms">
+                <strong>50/50 split:</strong> $295 to unlock &amp; finalize on private staging, remaining $295 only after you approve the finished site. Zero recurring contracts.
+              </div>
+            </div>
+            <div class="unlock-actions">
+              <button type="button" class="btn btn-primary" id="openUnlockDrawer">Approve &amp; unlock ($295 deposit)</button>
+              <button type="button" class="btn btn-outline" id="openTweaksDrawer">Request tweaks / ask a question</button>
+            </div>
+            <div class="reply-drawer" id="replyDrawer" style="display:none; margin:14px 0; padding:16px; border-radius:8px; background:var(--bg); border:1px solid var(--line);">
+              <div style="font-weight:600; font-size:14px; margin-bottom:6px;">Fastest way to proceed (no account needed):</div>
+              <p style="font-size:13.5px; color:var(--muted); margin-bottom:10px;">Reply directly to the email or DM where you received this link, or tap below to copy a quick note:</p>
+              <div id="drawerSnippet" style="font-size:13px; background:var(--surface); border:1px solid var(--line); border-radius:6px; padding:10px 12px; margin-bottom:10px; color:var(--ink);"></div>
+              <div style="display:flex; gap:10px; flex-wrap:wrap; align-items:center;">
+                <button type="button" class="btn btn-primary" id="copyReplyBtn" style="padding:8px 14px; font-size:13.5px;">Copy reply note</button>
+                <a id="drawerMailto" href="mailto:alex.northcraftweb@gmail.com?subject=Unlock Preview - Frisco Film Garage&body=Hi, I reviewed the private preview for Frisco Film Garage. Ready to unlock it for friscofilmgarage.com ($295 deposit)." class="btn btn-outline" style="padding:8px 14px; font-size:13.5px;">Open email app</a>
+                <span id="copyConfirm" style="font-size:13px; color:var(--ok); font-weight:600;"></span>
+              </div>
+            </div>
+            <p class="unlock-foot">No sales calls needed — everything can be wrapped up cleanly over email or DM. Want this preview removed? Just reply “remove” and it is deleted immediately.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+  <script>(function(){try{var s=new TextDecoder().decode(Uint8Array.from(atob('CiAgICBjb25zdCBFWFBJUkVTX0FUID0gbmV3IERhdGUoIjIwMjYtMTItMjFUMDk6Mjc6MTVaIikuZ2V0VGltZSgpOwogICAgZnVuY3Rpb24gY2hlY2tQcmV2aWV3SW50ZWdyaXR5KCkgewogICAgICBjb25zdCByaWJib24gPSBkb2N1bWVudC5xdWVyeVNlbGVjdG9yKCcucHJldmlldy1yaWJib24nKTsKICAgICAgY29uc3QgbG9jayA9IGRvY3VtZW50LmdldEVsZW1lbnRCeUlkKCd1bmxvY2snKTsKICAgICAgY29uc3Qgd21zID0gZG9jdW1lbnQucXVlcnlTZWxlY3RvckFsbCgnLndtLW92ZXJsYXknKTsKICAgICAgaWYgKCFyaWJib24gfHwgIWxvY2sgfHwgd21zLmxlbmd0aCA9PT0gMCkgcmV0dXJuIGZhbHNlOwogICAgICBjb25zdCByU3R5bGUgPSB3aW5kb3cuZ2V0Q29tcHV0ZWRTdHlsZShyaWJib24pOwogICAgICBjb25zdCBsU3R5bGUgPSB3aW5kb3cuZ2V0Q29tcHV0ZWRTdHlsZShsb2NrKTsKICAgICAgaWYgKHJTdHlsZS5kaXNwbGF5ID09PSAnbm9uZScgfHwgclN0eWxlLnZpc2liaWxpdHkgPT09ICdoaWRkZW4nIHx8IHBhcnNlRmxvYXQoclN0eWxlLm9wYWNpdHkpIDwgMC41KSByZXR1cm4gZmFsc2U7CiAgICAgIGlmIChsU3R5bGUuZGlzcGxheSA9PT0gJ25vbmUnIHx8IGxTdHlsZS52aXNpYmlsaXR5ID09PSAnaGlkZGVuJykgcmV0dXJuIGZhbHNlOwogICAgICByZXR1cm4gdHJ1ZTsKICAgIH0KICAgIGZ1bmN0aW9uIGVuZm9yY2VHdWFyZCgpIHsKICAgICAgY29uc3QgZXhwaXJlZCA9IERhdGUubm93KCkgPiBFWFBJUkVTX0FUOwogICAgICBpZiAoZXhwaXJlZCB8fCAhY2hlY2tQcmV2aWV3SW50ZWdyaXR5KCkpIHsKICAgICAgICBjb25zdCBlc3QgPSBkb2N1bWVudC5nZXRFbGVtZW50QnlJZCgnZXN0UmFuZ2UnKTsKICAgICAgICBpZiAoZXN0KSBlc3QudGV4dENvbnRlbnQgPSBleHBpcmVkID8gJ1ByZXZpZXcgZXhwaXJlZCcgOiAnUHJldmlldyBsb2NrZWQnOwogICAgICAgIGNvbnN0IGNvbnRyb2xzID0gZG9jdW1lbnQucXVlcnlTZWxlY3RvcignLmNhbGMtY29udHJvbHMnKTsKICAgICAgICBpZiAoY29udHJvbHMpIGNvbnRyb2xzLmlubmVySFRNTCA9ICc8ZGl2IHN0eWxlPSJwYWRkaW5nOjI0cHg7Zm9udC1zaXplOjE0cHg7b3BhY2l0eTowLjg1OyI+VGhpcyBpbnRlcmFjdGl2ZSBjb25jZXB0IHByZXZpZXcgaXMgaW5hY3RpdmUuIFJlcGx5IHRvIHlvdXIgcHJldmlldyBlbWFpbCB0byB1bmxvY2sgdGhlIGZ1bGwgcHJvZHVjdGlvbiBidWlsZC48L2Rpdj4nOwogICAgICAgIHJldHVybiBmYWxzZTsKICAgICAgfQogICAgICByZXR1cm4gdHJ1ZTsKICAgIH0KICAgIGRvY3VtZW50LmFkZEV2ZW50TGlzdGVuZXIoJ2NvbnRleHRtZW51JywgZnVuY3Rpb24oZSkgewogICAgICBpZiAoZS50YXJnZXQgJiYgKGUudGFyZ2V0LnRhZ05hbWUgPT09ICdJTUcnIHx8IGUudGFyZ2V0LmNsb3Nlc3QoJy5oZXJvLW1lZGlhJykgfHwgZS50YXJnZXQuY2xvc2VzdCgnLmdhbC1mcmFtZScpIHx8IGUudGFyZ2V0LmNsb3Nlc3QoJy5sb2NrZWQtem9uZScpKSkgewogICAgICAgIGUucHJldmVudERlZmF1bHQoKTsKICAgICAgfQogICAgfSk7CiAgICBkb2N1bWVudC5xdWVyeVNlbGVjdG9yQWxsKCdpbWcnKS5mb3JFYWNoKGZ1bmN0aW9uKGltZykgewogICAgICBpbWcuc2V0QXR0cmlidXRlKCdkcmFnZ2FibGUnLCAnZmFsc2UnKTsKICAgIH0pOwoKICAgIGNvbnN0IGRyYXdlciA9IGRvY3VtZW50LmdldEVsZW1lbnRCeUlkKCdyZXBseURyYXdlcicpOwogICAgY29uc3QgZHJhd2VyU25pcHBldCA9IGRvY3VtZW50LmdldEVsZW1lbnRCeUlkKCdkcmF3ZXJTbmlwcGV0Jyk7CiAgICBjb25zdCBjb3B5Q29uZmlybSA9IGRvY3VtZW50LmdldEVsZW1lbnRCeUlkKCdjb3B5Q29uZmlybScpOwogICAgY29uc3QgZHJhd2VyTWFpbHRvID0gZG9jdW1lbnQuZ2V0RWxlbWVudEJ5SWQoJ2RyYXdlck1haWx0bycpOwogICAgY29uc3QgVU5MT0NLX1RYVCA9ICJIaSBcdTIwMTQgSSByZXZpZXdlZCB0aGUgcHJpdmF0ZSBwcmV2aWV3IGZvciBGcmlzY28gRmlsbSBHYXJhZ2UuIExldCdzIHVubG9jayBpdCBmb3IgZnJpc2NvZmlsbWdhcmFnZS5jb20gKDUwLzUwIHNwbGl0LCAkMjk1IGRlcG9zaXQgdG8gc3RhcnQpLiI7CiAgICBjb25zdCBUV0VBS1NfVFhUID0gIkhpIFx1MjAxNCBJIGNoZWNrZWQgb3V0IHRoZSBwcmV2aWV3IGZvciBGcmlzY28gRmlsbSBHYXJhZ2UuIExvb2tzIGdyZWF0LCBxdWljayB0d2VhayBiZWZvcmUgd2UgdW5sb2NrOiI7CiAgICBjb25zdCBVTkxPQ0tfTUFJTCA9ICJtYWlsdG86YWxleC5ub3J0aGNyYWZ0d2ViQGdtYWlsLmNvbT9zdWJqZWN0PVVubG9jayBQcmV2aWV3IC0gRnJpc2NvIEZpbG0gR2FyYWdlJmJvZHk9SGksIEkgcmV2aWV3ZWQgdGhlIHByaXZhdGUgcHJldmlldyBmb3IgRnJpc2NvIEZpbG0gR2FyYWdlLiBSZWFkeSB0byB1bmxvY2sgaXQgZm9yIGZyaXNjb2ZpbG1nYXJhZ2UuY29tICgkMjk1IGRlcG9zaXQpLiI7CiAgICBjb25zdCBUV0VBS1NfTUFJTCA9ICJtYWlsdG86YWxleC5ub3J0aGNyYWZ0d2ViQGdtYWlsLmNvbT9zdWJqZWN0PVByZXZpZXcgVHdlYWtzIC0gRnJpc2NvIEZpbG0gR2FyYWdlJmJvZHk9SGksIEkgY2hlY2tlZCBvdXQgdGhlIHByZXZpZXcgZm9yIEZyaXNjbyBGaWxtIEdhcmFnZS4gUXVpY2sgdHdlYWsgSSB3b3VsZCBsaWtlIHRvIHNlZToiOwoKICAgIGZ1bmN0aW9uIHNob3dEcmF3ZXIodGV4dCwgbWFpbEhyZWYpIHsKICAgICAgZHJhd2VyLnN0eWxlLmRpc3BsYXkgPSAnYmxvY2snOwogICAgICBkcmF3ZXJTbmlwcGV0LnRleHRDb250ZW50ID0gdGV4dDsKICAgICAgY29weUNvbmZpcm0udGV4dENvbnRlbnQgPSAnJzsKICAgICAgaWYgKGRyYXdlck1haWx0byAmJiBtYWlsSHJlZikgZHJhd2VyTWFpbHRvLmhyZWYgPSBtYWlsSHJlZjsKICAgIH0KICAgIGRvY3VtZW50LmdldEVsZW1lbnRCeUlkKCdvcGVuVW5sb2NrRHJhd2VyJykub25jbGljayA9IGZ1bmN0aW9uKCkgeyBzaG93RHJhd2VyKFVOTE9DS19UWFQsIFVOTE9DS19NQUlMKTsgfTsKICAgIGRvY3VtZW50LmdldEVsZW1lbnRCeUlkKCdvcGVuVHdlYWtzRHJhd2VyJykub25jbGljayA9IGZ1bmN0aW9uKCkgeyBzaG93RHJhd2VyKFRXRUFLU19UWFQsIFRXRUFLU19NQUlMKTsgfTsKICAgIGRvY3VtZW50LmdldEVsZW1lbnRCeUlkKCdjb3B5UmVwbHlCdG4nKS5vbmNsaWNrID0gZnVuY3Rpb24oKSB7CiAgICAgIGlmIChuYXZpZ2F0b3IuY2xpcGJvYXJkKSBuYXZpZ2F0b3IuY2xpcGJvYXJkLndyaXRlVGV4dChkcmF3ZXJTbmlwcGV0LnRleHRDb250ZW50KTsKICAgICAgY29weUNvbmZpcm0udGV4dENvbnRlbnQgPSAnQ29waWVkIOKAlCBwYXN0ZSBpbnRvIHlvdXIgcmVwbHkhJzsKICAgIH07CiAgICAKICAgIGlmICghZW5mb3JjZUd1YXJkKCkpIHJldHVybjsKICAgIGNvbnN0IENGRyA9IHsidmVoaWNsZXMiOiBbeyJpZCI6ICJzZWRhbiIsICJuYW1lIjogIkNvdXBlIC8gU2VkYW4iLCAibXVsdCI6IDEuMH0sIHsiaWQiOiAic3V2IiwgIm5hbWUiOiAiTWlkc2l6ZSBTVVYgLyBDcm9zc292ZXIiLCAibXVsdCI6IDEuMTh9LCB7ImlkIjogInRydWNrIiwgIm5hbWUiOiAiRnVsbC1TaXplIFRydWNrIC8gMy1Sb3cgU1VWIiwgIm11bHQiOiAxLjM1fSwgeyJpZCI6ICJleG90aWMiLCAibmFtZSI6ICJTcG9ydHMgLyBFeG90aWMiLCAibXVsdCI6IDEuMjV9XSwgInBhY2thZ2VzIjogW3siaWQiOiAiZnVsbCIsICJuYW1lIjogIkZ1bGwgSW50ZXJpb3IgJiBFeHRlcmlvciBEZXRhaWwiLCAiZGVzYyI6ICJEZWVwIGNhYmluIHJlc2V0LCBkZWNvbnRhbWluYXRpb24gd2FzaCwgc2VhbGFudCIsICJsb3ciOiAyNjAsICJoaWdoIjogMzYwLCAidGltZSI6ICI0XHUyMDEzNiBIb3VycyJ9LCB7ImlkIjogImNvcnIiLCAibmFtZSI6ICJQYWludCBDb3JyZWN0aW9uICsgQ2VyYW1pYyAoMy1ZcikiLCAiZGVzYyI6ICJTd2lybCByZW1vdmFsICsgaHlkcm9waG9iaWMgZ2xvc3MgcHJvdGVjdGlvbiIsICJsb3ciOiA4NTAsICJoaWdoIjogMTIwMCwgInRpbWUiOiAiMVx1MjAxMzIgRGF5cyJ9LCB7ImlkIjogImNlcjUiLCAibmFtZSI6ICJGbGFnc2hpcCBDZXJhbWljIENvYXRpbmcgKDUtWXIrKSIsICJkZXNjIjogIk11bHRpLXN0YWdlIHByZXAgKyBwYWludCwgdHJpbSAmIGdsYXNzIGNvYXRpbmciLCAibG93IjogMTI1MCwgImhpZ2giOiAxNzUwLCAidGltZSI6ICIyIERheXMifSwgeyJpZCI6ICJwcGYiLCAibmFtZSI6ICJGcm9udC1FbmQgUFBGICsgQ2VyYW1pYyIsICJkZXNjIjogIlJvY2stY2hpcCBzZWxmLWhlYWxpbmcgZmlsbSBvbiBoaWdoLWltcGFjdCB6b25lcyIsICJsb3ciOiAxODUwLCAiaGlnaCI6IDI1MDAsICJ0aW1lIjogIjJcdTIwMTMzIERheXMifV0sICJhZGRvbnMiOiBbeyJpZCI6ICJ3aGVlbHMiLCAibmFtZSI6ICJXaGVlbCBGYWNlcyAmIENhbGlwZXJzIENlcmFtaWMiLCAibG93IjogMTgwLCAiaGlnaCI6IDI4MH0sIHsiaWQiOiAiZ2xhc3MiLCAibmFtZSI6ICJXaW5kc2hpZWxkICYgR2xhc3MgQ29hdGluZyIsICJsb3ciOiAxMjAsICJoaWdoIjogMTkwfSwgeyJpZCI6ICJlbmdpbmUiLCAibmFtZSI6ICJFbmdpbmUgQmF5IERldGFpbCIsICJsb3ciOiA4NSwgImhpZ2giOiAxNDB9XX07CiAgICBsZXQgYWN0aXZlVmVoID0gQ0ZHLnZlaGljbGVzWzBdOwogICAgbGV0IGFjdGl2ZVBrZyA9IENGRy5wYWNrYWdlc1sxXSB8fCBDRkcucGFja2FnZXNbMF07CiAgICBjb25zdCBhY3RpdmVBZGRvbnMgPSBuZXcgU2V0KCk7CgogICAgY29uc3QgdmVoR3JpZCA9IGRvY3VtZW50LmdldEVsZW1lbnRCeUlkKCd2ZWhHcmlkJyk7CiAgICBjb25zdCBwa2dHcmlkID0gZG9jdW1lbnQuZ2V0RWxlbWVudEJ5SWQoJ3BrZ0dyaWQnKTsKICAgIGNvbnN0IGFkZG9uTGlzdCA9IGRvY3VtZW50LmdldEVsZW1lbnRCeUlkKCdhZGRvbkxpc3QnKTsKICAgIGNvbnN0IGVzdFJhbmdlID0gZG9jdW1lbnQuZ2V0RWxlbWVudEJ5SWQoJ2VzdFJhbmdlJyk7CiAgICBjb25zdCBlc3RUaW1lID0gZG9jdW1lbnQuZ2V0RWxlbWVudEJ5SWQoJ2VzdFRpbWUnKTsKICAgIGNvbnN0IGVzdFZlaCA9IGRvY3VtZW50LmdldEVsZW1lbnRCeUlkKCdlc3RWZWgnKTsKCiAgICBmdW5jdGlvbiBmbXRNb25leShuKSB7CiAgICAgIHJldHVybiAnJCcgKyAoTWF0aC5yb3VuZChuIC8gMTApICogMTApLnRvTG9jYWxlU3RyaW5nKCdlbi1VUycpOwogICAgfQogICAgZnVuY3Rpb24gdXBkYXRlRXN0aW1hdGUoKSB7CiAgICAgIGlmICghZW5mb3JjZUd1YXJkKCkpIHJldHVybjsKICAgICAgbGV0IGxvdyA9IGFjdGl2ZVBrZy5sb3cgKiBhY3RpdmVWZWgubXVsdDsKICAgICAgbGV0IGhpZ2ggPSBhY3RpdmVQa2cuaGlnaCAqIGFjdGl2ZVZlaC5tdWx0OwogICAgICBDRkcuYWRkb25zLmZvckVhY2goZnVuY3Rpb24oYSkgewogICAgICAgIGlmIChhY3RpdmVBZGRvbnMuaGFzKGEuaWQpKSB7IGxvdyArPSBhLmxvdzsgaGlnaCArPSBhLmhpZ2g7IH0KICAgICAgfSk7CiAgICAgIGVzdFJhbmdlLnRleHRDb250ZW50ID0gZm10TW9uZXkobG93KSArICcg4oCTICcgKyBmbXRNb25leShoaWdoKTsKICAgICAgZXN0VGltZS50ZXh0Q29udGVudCA9IGFjdGl2ZVBrZy50aW1lOwogICAgICBlc3RWZWgudGV4dENvbnRlbnQgPSBhY3RpdmVWZWgubmFtZTsKICAgIH0KICAgIENGRy52ZWhpY2xlcy5mb3JFYWNoKGZ1bmN0aW9uKHYsIGlkeCkgewogICAgICBjb25zdCBiID0gZG9jdW1lbnQuY3JlYXRlRWxlbWVudCgnYnV0dG9uJyk7CiAgICAgIGIudHlwZSA9ICdidXR0b24nOwogICAgICBiLmNsYXNzTmFtZSA9ICd2ZWgtYnRuJyArIChpZHggPT09IDAgPyAnIGFjdGl2ZScgOiAnJyk7CiAgICAgIGIudGV4dENvbnRlbnQgPSB2Lm5hbWU7CiAgICAgIGIub25jbGljayA9IGZ1bmN0aW9uKCkgewogICAgICAgIGFjdGl2ZVZlaCA9IHY7CiAgICAgICAgZG9jdW1lbnQucXVlcnlTZWxlY3RvckFsbCgnLnZlaC1idG4nKS5mb3JFYWNoKGZ1bmN0aW9uKHgpIHsgeC5jbGFzc0xpc3QucmVtb3ZlKCdhY3RpdmUnKTsgfSk7CiAgICAgICAgYi5jbGFzc0xpc3QuYWRkKCdhY3RpdmUnKTsgdXBkYXRlRXN0aW1hdGUoKTsKICAgICAgfTsKICAgICAgdmVoR3JpZC5hcHBlbmRDaGlsZChiKTsKICAgIH0pOwogICAgQ0ZHLnBhY2thZ2VzLmZvckVhY2goZnVuY3Rpb24ocGspIHsKICAgICAgY29uc3QgYiA9IGRvY3VtZW50LmNyZWF0ZUVsZW1lbnQoJ2J1dHRvbicpOwogICAgICBiLnR5cGUgPSAnYnV0dG9uJzsKICAgICAgYi5jbGFzc05hbWUgPSAncGtnLW9wdCcgKyAocGsuaWQgPT09IGFjdGl2ZVBrZy5pZCA/ICcgYWN0aXZlJyA6ICcnKTsKICAgICAgYi5pbm5lckhUTUwgPSAnPHN0cm9uZz4nICsgcGsubmFtZSArICc8L3N0cm9uZz48c3Bhbj4nICsgcGsuZGVzYyArICc8L3NwYW4+JzsKICAgICAgYi5vbmNsaWNrID0gZnVuY3Rpb24oKSB7CiAgICAgICAgYWN0aXZlUGtnID0gcGs7CiAgICAgICAgZG9jdW1lbnQucXVlcnlTZWxlY3RvckFsbCgnLnBrZy1vcHQnKS5mb3JFYWNoKGZ1bmN0aW9uKHgpIHsgeC5jbGFzc0xpc3QucmVtb3ZlKCdhY3RpdmUnKTsgfSk7CiAgICAgICAgYi5jbGFzc0xpc3QuYWRkKCdhY3RpdmUnKTsgdXBkYXRlRXN0aW1hdGUoKTsKICAgICAgfTsKICAgICAgcGtnR3JpZC5hcHBlbmRDaGlsZChiKTsKICAgIH0pOwogICAgQ0ZHLmFkZG9ucy5mb3JFYWNoKGZ1bmN0aW9uKGEpIHsKICAgICAgY29uc3QgYiA9IGRvY3VtZW50LmNyZWF0ZUVsZW1lbnQoJ2J1dHRvbicpOwogICAgICBiLnR5cGUgPSAnYnV0dG9uJzsKICAgICAgYi5jbGFzc05hbWUgPSAnYWRkb24tY2hpcCc7CiAgICAgIGIudGV4dENvbnRlbnQgPSAnKyAnICsgYS5uYW1lOwogICAgICBiLm9uY2xpY2sgPSBmdW5jdGlvbigpIHsKICAgICAgICBpZiAoYWN0aXZlQWRkb25zLmhhcyhhLmlkKSkgeyBhY3RpdmVBZGRvbnMuZGVsZXRlKGEuaWQpOyBiLmNsYXNzTGlzdC5yZW1vdmUoJ2FjdGl2ZScpOyB9CiAgICAgICAgZWxzZSB7IGFjdGl2ZUFkZG9ucy5hZGQoYS5pZCk7IGIuY2xhc3NMaXN0LmFkZCgnYWN0aXZlJyk7IH0KICAgICAgICB1cGRhdGVFc3RpbWF0ZSgpOwogICAgICB9OwogICAgICBhZGRvbkxpc3QuYXBwZW5kQ2hpbGQoYik7CiAgICB9KTsKICAgIGRvY3VtZW50LmdldEVsZW1lbnRCeUlkKCdzaW1CdG4nKS5vbmNsaWNrID0gZnVuY3Rpb24oKSB7CiAgICAgIGlmICghZW5mb3JjZUd1YXJkKCkpIHJldHVybjsKICAgICAgY29uc3QgY2FyID0gKGRvY3VtZW50LmdldEVsZW1lbnRCeUlkKCdzaW1DYXInKS52YWx1ZSB8fCAnMjAyNCBQb3JzY2hlIE1hY2FuJykudHJpbSgpOwogICAgICBjb25zdCBwaCA9IChkb2N1bWVudC5nZXRFbGVtZW50QnlJZCgnc2ltUGhvbmUnKS52YWx1ZSB8fCAnKDU1NSkgMDE4LTQyOTAnKS50cmltKCk7CiAgICAgIGNvbnN0IHRvYXN0ID0gZG9jdW1lbnQuZ2V0RWxlbWVudEJ5SWQoJ2xlYWRUb2FzdCcpOwogICAgICBjb25zdCBleHRyYXMgPSBBcnJheS5mcm9tKGFjdGl2ZUFkZG9ucykubWFwKGZ1bmN0aW9uKGlkKSB7IHJldHVybiBDRkcuYWRkb25zLmZpbmQoZnVuY3Rpb24oYSkgeyByZXR1cm4gYS5pZCA9PT0gaWQ7IH0pLm5hbWU7IH0pLmpvaW4oJywgJykgfHwgJ05vbmUnOwogICAgICB0b2FzdC5pbm5lckhUTUwgPQogICAgICAgICc8c3Ryb25nPkRlbW8gTGVhZCBBbGVydCAobGl2ZSBlbWFpbCByb3V0aW5nIGFjdGl2YXRlcyBvbiB1bmxvY2spOjwvc3Ryb25nPicgKwogICAgICAgICdOZXcgcXVvdGUgcmVxdWVzdCBmb3IgRnJpc2NvIEZpbG0gR2FyYWdlOiAnICsgY2FyICsgJyAoJyArIGFjdGl2ZVZlaC5uYW1lICsgJykgwrcgJyArCiAgICAgICAgYWN0aXZlUGtnLm5hbWUgKyAnIMK3IEFkZC1vbnM6ICcgKyBleHRyYXMgKwogICAgICAgICcgwrcgU2hvd24gZXN0aW1hdGU6ICcgKyBlc3RSYW5nZS50ZXh0Q29udGVudCArICcgwrcgQ2xpZW50IHBob25lOiAnICsgcGggKyAnLic7CiAgICAgIHRvYXN0LmNsYXNzTGlzdC5hZGQoJ3Nob3cnKTsKICAgIH07CiAgICB1cGRhdGVFc3RpbWF0ZSgpOwogICAg'),function(c){return c.charCodeAt(0);}));(new Function(s))();}catch(e){}})();</script>
+</body>
+</html>
