@@ -1,0 +1,110 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow,noarchive">
+<meta name="theme-color" content="#eeebe3">
+<title>Alder &amp; Stone | Kitchens &amp; Closets | Northcraft concept</title>
+<meta name="description" content="Browse a collection of finishes and create your own three-step kitchen or closet renovation brief. An interactive Northcraft design concept.">
+<link rel="icon" href="assets/mark.svg" type="image/svg+xml">
+<link rel="stylesheet" href="alder.css">
+<script src="alder.js" defer></script>
+</head>
+<body id="top">
+<a class="skip" href="#main">Skip to content</a>
+<header class="mast wrap">
+  <a class="brand" href="#top" aria-label="Alder and Stone home">
+    <img src="assets/mark.svg" width="45" height="45" alt="">
+    <span>Alder <i>&amp;</i> Stone<small>Kitchens &amp; Closets</small></span>
+  </a>
+  <nav aria-label="Studio">
+    <a href="#study">The studio</a>
+    <a href="#finishes">Finishes</a>
+    <a class="head-action" href="#brief">Plan a room <span aria-hidden="true">↗</span></a>
+  </nav>
+</header>
+<main id="main">
+  <section class="hero wrap" id="study" aria-labelledby="hero-title">
+    <div class="hero-copy">
+      <p class="eyebrow"><span class="square"></span> LOS ANGELES / DESIGN STUDY NO. 06</p>
+      <h1 id="hero-title">Room to feel<br><i>at home.</i></h1>
+      <p class="lede">Custom kitchens and closets, shaped around the quiet rituals of every day.</p>
+      <div class="hero-actions">
+        <a class="button dark" href="#brief">Build your brief <span aria-hidden="true">↗</span></a>
+        <a class="line-link" href="#finishes">Explore finishes <span aria-hidden="true">↓</span></a>
+      </div>
+    </div>
+    <figure class="hero-art">
+      <div class="hero-media">
+        <img src="assets/alder-hero.svg" alt="Illustrated kitchen with warm oak cabinetry, honed marble and three walnut stools." fetchpriority="high" width="1600" height="1200">
+        <span class="art-tick" aria-hidden="true">A / 01</span>
+      </div>
+      <figcaption><span>THE CANYON KITCHEN</span><span>Oak, honed stone, aged brass</span></figcaption>
+    </figure>
+  </section>
+  <div class="notes">
+    <div class="wrap notes-inner">
+      <span>01 <b>Kitchens</b></span><span>02 <b>Closets</b></span><span>03 <b>Custom storage</b></span>
+      <span class="notes-extra">WEST COAST INTERIORS</span>
+    </div>
+  </div>
+  <section class="finishes wrap" id="finishes" aria-labelledby="finishes-title">
+    <div class="material" id="material" data-finish="oak">
+      <span class="material-no" id="specimen">SPECIMEN / 01</span>
+      <div class="palette" aria-hidden="true"><div class="terrazzo"></div><div class="panel"><span class="pull"></span></div><div class="stone"></div></div>
+      <div class="material-cap"><span id="sample-wood">Rift oak</span><span id="sample-stone">Honed Calacatta</span><span id="sample-metal">Antique brass</span></div>
+    </div>
+    <div class="finishes-copy">
+      <p class="eyebrow"><span class="square"></span> 01 / THE FINISH LIBRARY</p>
+      <h2 id="finishes-title">Start with<br><i>the grain.</i></h2>
+      <p id="finish-description" aria-live="polite">Straight-grained oak, softly veined stone and warm brass. A brighter palette for rooms with changing light.</p>
+      <div class="chips" role="group" aria-label="Material palettes">
+        <button type="button" class="chip" data-choice="oak" aria-pressed="true"><span class="dot oak"></span>Rift oak</button>
+        <button type="button" class="chip" data-choice="walnut" aria-pressed="false"><span class="dot walnut"></span>Walnut</button>
+        <button type="button" class="chip" data-choice="olive" aria-pressed="false"><span class="dot olive"></span>Olive lacquer</button>
+      </div>
+      <a href="#brief" class="line-link" id="include-finish">Add this palette to my brief <span aria-hidden="true">↗</span></a>
+    </div>
+  </section>
+  <section class="brief-section" id="brief" aria-labelledby="brief-title">
+    <div class="wrap brief">
+      <div class="brief-copy">
+        <p class="eyebrow"><span class="square"></span> 02 / THE PROJECT BRIEF</p>
+        <h2 id="brief-title">A first draft<br><i>for your space.</i></h2>
+        <p>Choose the room, tell us what needs to change, and set a rough timeline. Take the brief to any designer.</p>
+        <p class="private">This is an interactive concept. Your answers stay here; nothing is sent or booked.</p>
+      </div>
+      <div class="wizard">
+        <form id="planner">
+          <div class="wizard-top"><span class="eyebrow" id="step-label">STEP 01 / 03</span><span id="saved-finish" aria-live="polite">Rift oak palette</span></div>
+          <div class="step-track" aria-hidden="true"><span id="step-bar"></span></div>
+          <h3 tabindex="-1" id="question">Which room are you planning?</h3>
+          <div class="options" role="group" aria-labelledby="question" id="options"></div>
+          <div class="wizard-actions">
+            <button type="button" class="text-button" id="back" hidden><span aria-hidden="true">←</span> Back</button>
+            <button type="submit" class="button dark" id="continue" disabled>Continue <span aria-hidden="true">↗</span></button>
+          </div>
+        </form>
+        <section id="summary" hidden aria-labelledby="summary-title">
+          <p class="eyebrow">BRIEF COMPLETE</p>
+          <h3 id="summary-title" tabindex="-1">Your space, in four lines.</h3>
+          <dl id="choices"></dl>
+          <div class="wizard-actions">
+            <button type="button" class="text-button" id="restart">Start over</button>
+            <button type="button" class="button dark" id="download">Download brief <span aria-hidden="true">↓</span></button>
+          </div>
+          <p id="download-status" role="status"></p>
+        </section>
+        <noscript><p>Enable JavaScript to choose materials or use the room planner.</p></noscript>
+      </div>
+    </div>
+  </section>
+</main>
+<footer class="wrap footer">
+  <a class="brand" href="#top"><img src="assets/mark.svg" width="45" height="45" alt=""><span>Alder <i>&amp;</i> Stone<small>Kitchens &amp; Closets</small></span></a>
+  <span>A design concept by <a href="../index.html" id="demo-home">Northcraft Sites</a></span>
+  <a class="line-link" href="#top">Back to top <span aria-hidden="true">↑</span></a>
+</footer>
+</body>
+</html>

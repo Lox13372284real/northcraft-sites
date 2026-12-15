@@ -5,7 +5,7 @@
   <meta name="viewport" content="width=device-width,initial-scale=1">
   <meta name="theme-color" content="#E6E5E1">
   <title>Northcraft Sites | Web design for local businesses</title>
-  <meta name="description" content="An independent studio building websites for U.S. service businesses. Explore four live demos, try the estimator and preview your design before you pay. From $590.">
+  <meta name="description" content="An independent studio building websites for U.S. service businesses. Explore six live demos, try the estimator and preview your design before you pay. From $590.">
   <link rel="canonical" href="https://northcraftsites.com/">
   <meta property="og:title" content="Northcraft Sites | An independent web design studio">
   <meta property="og:description" content="Try the live demos and see how a customer gets from a first look to a useful inquiry. Fixed-price websites from $590.">
@@ -51,6 +51,8 @@
       <a class="cap" href="#estimator">Estimator</a>
       <a class="cap" href="#process">Process</a>
       <a class="cap" href="#pricing">Pricing</a>
+      <a class="cap" href="./audit/" data-route>Free audit</a>
+      <a class="cap" href="./partners/" data-route>For agencies</a>
     </nav>
     <a class="cap yellow" href="mailto:alex@northcraftsites.com?subject=Private%20Website%20Concept%20Request">Request a preview <svg class="icon"><use href="#ne"/></svg></a>
     <button type="button" id="menu" class="cap" aria-expanded="false" aria-controls="nav" aria-label="Menu"><span></span><span></span></button>
@@ -96,12 +98,12 @@
       <div class="intro">
         <div><p class="meta"><svg class="icon"><use href="#burst"/></svg>Studio showcase</p>
         <h2 id="work-title">Take a test drive.</h2></div>
-        <div class="controls"><span id="count" aria-live="polite">01 / 04</span>
+        <div class="controls"><span id="count" aria-live="polite">01 / 06</span>
           <button type="button" class="circle" id="slidePrev" aria-label="Previous demo"><svg class="icon reverse"><use href="#right"/></svg></button>
           <button type="button" class="circle" id="slideNext" aria-label="Next demo"><svg class="icon"><use href="#right"/></svg></button>
         </div>
       </div>
-      <div id="showcaseTrack" tabindex="0" role="group" aria-label="Four demo websites; scroll sideways or use arrows">
+      <div id="showcaseTrack" tabindex="0" role="group" aria-label="Six demo websites; scroll sideways or use arrows">
         <article class="case">
           <a href="./demo-detailing/" data-demo class="shot" aria-label="View Apex Ceramic &amp; PPF" tabindex="-1">
             <img src="./assets/hero-detailing.jpg" alt="Porsche GT3 in a concrete showroom" loading="lazy" width="1344" height="756">
@@ -138,8 +140,33 @@
           <p>Find a starting care plan by choosing a priority, a weekly schedule and a start date.</p>
           <a href="./gracewell-preview/" data-demo class="open" aria-label="Open live demo: GraceWell Home Care">Open live demo <svg class="icon"><use href="#ne"/></svg></a>
         </article>
+        <article class="case">
+          <a href="./demo-medspa/" data-demo class="shot" aria-label="View Solstice Medical Aesthetics" tabindex="-1">
+            <img src="./demo-medspa/assets/solstice-hero.svg" alt="Sunlit skincare still life overlooking a California cove" loading="lazy" width="1600" height="1200">
+            <span>Medical aesthetics</span>
+          </a>
+          <div class="caption"><h3 class="long-name">Solstice Medical Aesthetics</h3><span>Newport Beach, CA</span></div>
+          <p>Browse the treatment menu and shape a private consultation in three steps.</p>
+          <a href="./demo-medspa/" data-demo class="open" aria-label="Open live demo: Solstice Medical Aesthetics">Open live demo <svg class="icon"><use href="#ne"/></svg></a>
+        </article>
+        <article class="case">
+          <a href="./demo-remodeling/" data-demo class="shot" aria-label="View Alder &amp; Stone" tabindex="-1">
+            <img src="./assets/northcraft/alder-study.svg" alt="An oak and stone kitchen with three walnut stools" loading="lazy" width="1600" height="1200">
+            <span>Kitchens &amp; closets</span>
+          </a>
+          <div class="caption"><h3>Alder &amp; Stone</h3><span>Los Angeles, CA</span></div>
+          <p>Compare finishes and turn your ideas for a kitchen or closet into a project brief.</p>
+          <a href="./demo-remodeling/" data-demo class="open" aria-label="Open live demo: Alder &amp; Stone">Open live demo <svg class="icon"><use href="#ne"/></svg></a>
+        </article>
       </div>
-      <div class="index" aria-label="Go to a demo"><button type="button" aria-label="Show Apex" aria-current="true"></button><button type="button" aria-label="Show Crestline"></button><button type="button" aria-label="Show Roast and Ritual"></button><button type="button" aria-label="Show GraceWell"></button></div>
+      <div class="index" role="group" aria-label="Go to a demo">
+        <button type="button" aria-label="Show Apex" aria-current="true"></button>
+        <button type="button" aria-label="Show Crestline"></button>
+        <button type="button" aria-label="Show Roast and Ritual"></button>
+        <button type="button" aria-label="Show GraceWell"></button>
+        <button type="button" aria-label="Show Solstice"></button>
+        <button type="button" aria-label="Show Alder and Stone"></button>
+      </div>
     </section>
     <section id="estimator" class="studio wrap" aria-labelledby="est-title">
       <div class="intro">
@@ -183,22 +210,25 @@
     </section>
     <section id="pricing" class="inset pricing" aria-labelledby="pricing-title">
       <div class="intro"><div><p class="meta"><svg class="icon"><use href="#burst"/></svg>Studio pricing</p><h2 id="pricing-title">Two flat rates.</h2></div>
-        <p>Pay half to begin the build and the balance when you approve staging. No monthly retainers.</p>
+        <p>Timelines start on the agreed date once scope, materials and funding are in place.</p>
       </div>
+      <p class="credit"><svg class="icon" aria-hidden="true"><use href="#burst"/></svg><span><strong>Start small. Keep the full credit.</strong> Upgrade within 14 calendar days of Sprint handoff and the full $590 paid counts toward Growth. $900 remaining before add-ons.</span></p>
       <div class="tiers">
         <article>
-          <div class="tier-head"><h3>Conversion Landing</h3><span>48 hours</span></div>
+          <div class="tier-head"><h3>Conversion Sprint</h3><span>48 hours</span></div>
           <p class="fee">$590 <small>USD</small></p>
           <p>One page that turns a quick look into a call or a project inquiry.</p>
-          <ul><li>Custom design using your photos</li><li>Quote estimator or consultation form</li><li>Inbox delivery and one-tap calling</li><li>$295 now, $295 on approval, or $490 upfront</li></ul>
-          <a class="btn dark" href="mailto:alex@northcraftsites.com?subject=Conversion%20Landing%20Preview%20(%24590)">Request a landing preview <svg class="icon"><use href="#ne"/></svg></a>
+          <ul><li>Custom design using your photos</li><li>Quote estimator or consultation form</li><li>Inbox delivery and one-tap calling</li><li>Direct split by agreement: $295 + $295</li></ul>
+          <a class="btn dark" href="mailto:alex@northcraftsites.com?subject=Conversion%20Sprint%20Preview%20(%24590)">Request a Sprint preview <svg class="icon"><use href="#ne"/></svg></a>
+          <a class="plan-link" href="./approve/index.html?plan=sprint">Review Sprint options <svg class="icon"><use href="#right"/></svg></a>
         </article>
         <article>
-          <div class="tier-head"><h3>Flagship Multi-Page Studio</h3><span>5 days</span></div>
+          <div class="tier-head"><h3>Growth</h3><span>5 days</span></div>
           <p class="fee">$1,490 <small>USD</small></p>
           <p>Room for a full portfolio, multiple locations and specialty services.</p>
-          <ul><li>Up to six custom pages with art direction and motion</li><li>Multi-service estimator or event booking flow</li><li>Local search structure and site speed checks</li><li>$745 now, $745 on approval</li></ul>
-          <a class="btn yellow" href="mailto:alex@northcraftsites.com?subject=Flagship%20Studio%20Build%20(%241%2C490)">Request a flagship preview <svg class="icon"><use href="#ne"/></svg></a>
+          <ul><li>Up to six custom pages with art direction and motion</li><li>Multi-service estimator or event booking flow</li><li>Local search structure and site speed checks</li><li>Direct split by agreement: $745 + $745</li></ul>
+          <a class="btn yellow" href="mailto:alex@northcraftsites.com?subject=Growth%20Preview%20(%241%2C490)">Request a Growth preview <svg class="icon"><use href="#ne"/></svg></a>
+          <a class="plan-link" href="./approve/index.html?plan=growth">Review Growth options <svg class="icon"><use href="#right"/></svg></a>
         </article>
       </div>
     </section>
@@ -215,7 +245,7 @@
         <div class="copy"><button type="button" id="copyMailBtn" class="btn ghost">Copy email <svg class="icon" viewBox="0 0 24 24"><path d="M8 8h13v13H8zM3 15V3h12" stroke="currentColor" stroke-width="2" fill="none"/></svg></button><span id="copyOk" role="status"></span></div>
       </div>
       <svg class="footer-word" aria-hidden="true" viewBox="0 0 1063 124"><use href="#word"/></svg>
-      <div class="fine"><span>© 2026 Northcraft Sites</span><span>Independent web design for U.S. businesses</span><a href="#top">Back to top ↑</a></div>
+      <div class="fine"><span>© 2026 Northcraft Sites</span><span><a href="./partners/" data-route>White-label services for agencies ↗</a></span><a data-route href="./audit/">Free website audit &#8599;</a><a href="#top">Back to top ↑</a></div>
     </div>
   </footer>
 </body>

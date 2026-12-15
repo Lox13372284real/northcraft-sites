@@ -3,7 +3,7 @@
 const $ = id => document.getElementById(id);
 const reduced = matchMedia('(prefers-reduced-motion: reduce)');
 if (location.protocol === 'file:') {
-  document.querySelectorAll('a[data-demo]').forEach(link => link.href += 'index.html');
+  document.querySelectorAll('a[data-demo], a[data-route]').forEach(link => link.href += 'index.html');
 }
 
 const nav = $('nav');
@@ -57,10 +57,17 @@ const wide = matchMedia('(min-width:921px)');
 const marks = [...document.querySelectorAll('.index button')];
 let current = 0;
 let moveTimer;
+const ordinal = n => String(n).padStart(2, '0');
 function mark(index) {
   current = wide.matches ? index - index % 2 : index;
-  $('count').textContent = wide.matches ? '0' + (current + 1) + '–0' + (current + 2) + ' / 04' : '0' + (current + 1) + ' / 04';
-  marks.forEach((node, i) => node.setAttribute('aria-current', String(i === current)));
+  const first = ordinal(current + 1);
+  const range = wide.matches ? first + '–' + ordinal(current + 2) : first;
+  $('count').textContent = range + ' / ' + ordinal(cards.length);
+  marks.forEach((node, i) => {
+    const shown = cards.slice(i, i + (wide.matches ? 2 : 1));
+    node.setAttribute('aria-label', 'Show ' + shown.map(card => card.querySelector('h3').textContent).join(', '));
+    node.setAttribute('aria-current', String(i === current));
+  });
 }
 function go(index) {
   mark((index + cards.length) % cards.length);

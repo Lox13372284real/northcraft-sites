@@ -301,6 +301,7 @@ footer .ribbon{transform:translateY(-47%)}
  .proof svg{width:16px;height:16px}
 
  .caption h3{font-size:28px}
+ .caption h3.long-name{font-size:clamp(22px,6.8vw,28px)}
  .case p{font-size:16px}
  .ribbon svg{width:1000px;height:76px}
  .studio .intro>p,.pricing .intro>p{font-size:16px}
@@ -336,4 +337,29 @@ footer .ribbon{transform:translateY(-47%)}
 @media(prefers-reduced-motion:reduce){
  html{scroll-behavior:auto}
  *,*:before,*:after{animation:none!important;transition:none!important}
+}
+
+/* A compact route to the local self-assessment and the two project reviews. */
+.pricing .credit{display:flex;align-items:center;gap:14px;border-top:1px solid var(--hair);padding:21px 0 27px;font-size:clamp(16px,1.18vw,19px);text-wrap:pretty;max-width:none}
+.pricing .credit .icon{width:35px;height:35px;border-radius:50%;background:var(--accent);padding:8px}
+.credit strong{font-weight:760}
+.plan-link{display:flex;align-items:center;justify-content:center;gap:9px;min-height:45px;margin:8px auto -13px;font-size:15px;font-weight:650}
+.plan-link .icon{transition:transform .2s var(--e)}
+.plan-link:hover .icon{transform:translateX(4px)}
+@media(min-width:921px) and (max-width:1080px){
+ .mast .cap{padding-inline:13px;font-size:13px;white-space:nowrap}
+ .mast .brand{font-size:18px}
+}
+@media(max-width:920px){
+ .mast nav.opened{max-height:calc(100dvh - 84px);overflow:auto;overscroll-behavior:contain}
+}
+@media(max-width:720px){
+ .pricing .credit{align-items:flex-start;padding:18px 0;gap:10px;font-size:15px}
+ .pricing .credit .icon{width:27px;height:27px;padding:6px}
+ .credit strong{display:block;margin-bottom:4px}
+ .fine{display:grid;grid-template-columns:1fr auto;gap:4px 12px;align-items:center}
+ .fine span+span{display:block}
+ .fine span:first-child{grid-area:2/1}
+ .fine a{display:flex;align-items:center;min-height:44px}
+ .fine>a:last-child{justify-content:end}
 }

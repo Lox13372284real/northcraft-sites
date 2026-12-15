@@ -1,0 +1,116 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex, nofollow, noarchive">
+  <meta name="theme-color" content="#e6e5e1">
+  <title>Plan your website | Northcraft Sites</title>
+  <meta name="description" content="Choose a one-page Conversion Sprint or a Growth website. Compare one-time costs and optional monthly care, then copy a brief for review.">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%23232321'/%3E%3Cpath d='M16 3L28 28 16 22 4 28Z' fill='%23F4D026'/%3E%3C/svg%3E">
+  <link rel="stylesheet" href="scope.css">
+  <script defer src="scope.js"></script>
+</head>
+<body>
+  <svg class="library" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+    <defs>
+      <symbol id="north" viewBox="0 0 32 32"><path fill="currentColor" stroke="none" d="M16 1 30 30 16 23 2 30Z"/></symbol>
+      <symbol id="arrow" viewBox="0 0 24 24"><path d="M4 12h16m-7-7 7 7-7 7" stroke-width="2.3"/></symbol>
+      <symbol id="sheets" viewBox="0 0 24 24"><rect x="8" y="8" width="13" height="13" rx="2"/><path d="M5 16H4a1 1 0 0 1-1-1V4a1 1 0 0 1 1-1h11a1 1 0 0 1 1 1v1"/></symbol>
+      <symbol id="watch" viewBox="0 0 24 24"><path d="M12 2l8 3v6q0 7-8 11-8-4-8-11V5Z"/><path d="m8.6 11.6 2.2 2.3 4.7-5"/></symbol>
+      <symbol id="place" viewBox="0 0 24 24"><path d="M20 10c0 5-8 12-8 12S4 15 4 10a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/></symbol>
+      <symbol id="bolt" viewBox="0 0 24 24"><path d="M13.4 2 4 14h6l-.6 8L20 9h-7Z"/></symbol>
+    </defs>
+  </svg>
+  <header>
+    <a class="brand" href="../index.html" aria-label="Northcraft Sites home"><svg aria-hidden="true"><use href="#north"/></svg>Northcraft</a>
+    <a class="back" href="../index.html"><svg aria-hidden="true"><use href="#arrow"/></svg>Back to studio</a>
+  </header>
+  <main>
+    <h1>Build your <span>brief.<svg viewBox="0 0 270 32" preserveAspectRatio="none" aria-hidden="true"><path d="M7 22Q98 -1 261 15Q114 10 34 27Z"/></svg></span></h1>
+    <p class="intro">Choose your scope and copy a brief for review.</p>
+    <a href="#estimate" class="dock">
+    <span>Review estimate <svg aria-hidden="true"><use href="#arrow"/></svg></span>
+    <span id="mini">$590</span>
+  </a>
+    <noscript>This calculator needs JavaScript to update prices. No information is submitted here.</noscript>
+    <div class="layout">
+      <div class="choices">
+        <fieldset>
+          <legend><b>01</b> Choose your build</legend>
+          <div class="plans">
+            <label class="plan">
+              <input type="radio" name="plan" id="sprint" value="sprint" checked aria-label="Conversion Sprint, $590">
+              <span class="plan-name">Conversion Sprint</span>
+              <span class="amount">$590 <small>48 hours</small></span>
+              <span class="details">One landing page with a quote tool or an inquiry form.</span>
+            </label>
+            <label class="plan">
+              <input type="radio" name="plan" id="growth" value="growth" aria-label="Growth, $1,490">
+              <span class="plan-name">Growth</span>
+              <span class="amount">$1,490 <small>5 days</small></span>
+              <span class="details">Up to six pages with service details, a portfolio and an inquiry flow.</span>
+            </label>
+          </div>
+          <div class="credit">
+            <strong>100% credit</strong>
+            <p id="credit-note">Upgrade within 14 calendar days of Sprint handoff and the full $590 counts toward Growth.</p>
+            <label id="credit-option" hidden>
+              <input type="checkbox" id="credit" role="switch" aria-describedby="credit-note">
+              <span>Request my $590 Sprint credit</span>
+            </label>
+          </div>
+        </fieldset>
+        <fieldset class="addons">
+          <legend><b>02</b> Add what you need</legend>
+          <label>
+            <svg aria-hidden="true"><use href="#watch"/></svg>
+            <span><strong>Website Care</strong><span class="details">Monthly checks and small content updates.</span></span>
+            <span class="extra">+$99<small>/mo</small></span>
+            <input type="checkbox" id="care" role="switch" aria-label="Website Care, $99 per month">
+          </label>
+          <label>
+            <svg aria-hidden="true"><use href="#place"/></svg>
+            <span><strong>Local SEO</strong><span class="details">Local service-area copy and internal links.</span></span>
+            <span class="extra">+$250</span>
+            <input type="checkbox" id="seo" role="switch" aria-label="Local SEO, $250 one-time">
+          </label>
+          <label>
+            <svg aria-hidden="true"><use href="#bolt"/></svg>
+            <span><strong>24h Rush</strong><span class="details" id="rush-note">Sprint only. Requires a confirmed slot and all materials.</span></span>
+            <span class="extra">+$150</span>
+            <input type="checkbox" id="rush" role="switch" aria-label="24-hour Rush, $150 one-time" aria-describedby="rush-note">
+          </label>
+        </fieldset>
+      </div>
+      <section class="ticket" id="estimate" aria-labelledby="heading" tabindex="-1">
+        <div class="slip">
+          <div class="stamp" aria-hidden="true"><svg><use href="#north"/></svg> Northcraft Sites</div>
+          <div class="ticket-head"><h2 id="heading">Your estimate</h2><span>USD</span></div>
+          <dl class="items">
+            <div><dt id="package">Conversion Sprint</dt><dd id="base">$590</dd></div>
+            <div id="deduction" hidden><dt>Sprint credit, if eligible</dt><dd>−$590</dd></div>
+            <div id="search-row" hidden><dt>Local SEO</dt><dd>$250</dd></div>
+            <div id="rush-row" hidden><dt>Rush, if available</dt><dd>$150</dd></div>
+            <div class="date"><dt>Target delivery</dt><dd id="delivery">48 hours</dd></div>
+          </dl>
+          <p id="conditions">Timing starts once scope, materials and a start date are confirmed.</p>
+          <div class="tear"></div>
+          <dl class="totals" aria-live="polite" aria-atomic="true">
+            <div class="total"><dt>One-time</dt><dd id="once">$590</dd></div>
+            <div><dt id="monthly-label">Monthly care</dt><dd id="monthly">$0/mo</dd></div>
+          </dl>
+          <button id="copy" type="button"><svg aria-hidden="true"><use href="#sheets"/></svg><span>Copy brief for review</span></button>
+          <p id="notice" role="status">Paste it into your reply to Alex. Nothing is sent, booked or charged here.</p>
+          <details id="review">
+            <summary>Read your brief</summary>
+            <textarea aria-label="Your project brief" rows="9" spellcheck="false" readonly></textarea>
+          </details>
+        </div>
+      </section>
+    </div>
+  </main>
+  <footer><span>Northcraft Sites</span><span>Questions? alex@northcraftsites.com</span></footer>
+
+</body>
+</html>
