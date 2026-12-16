@@ -75,9 +75,9 @@
       hint: 'Count the steps from your homepage, not the time it takes you to reply.',
       choices: ['One tap to a short form or booking tool', 'Several pages or a long form', 'Visitors have to call or hunt for details'],
       tips: [
-        ['Check the handoff', 'Try the form on your phone. Verify the confirmation explains when to expect a reply and the request reaches your team.'],
-        ['Shorten the first step', 'Ask for {fields}, plus a way to reply. Save the rest for later.'],
-        ['Offer an after-hours option', 'Add a short form beside your phone number. Ask for {fields} and a way to reply.']
+        ['Check the handoff', 'Use a test inquiry on your phone. Time the confirmation and check that it tells the customer when to expect a personal reply. Aim for 15 seconds.'],
+        ['Shorten the first step', 'Ask for {fields} and a way to reply. A short confirmation can cover the next step while you are on a job.'],
+        ['Make it easy to ask after hours', 'Put a short form beside your number. Set up a reply for common questions and a one-line note to your phone. Keep custom quotes for the site visit.']
       ]
     },
     {

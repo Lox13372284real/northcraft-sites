@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="en">
+<html lang="en-US">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
@@ -10,6 +10,8 @@
   <link rel="icon" href="assets/mark.svg" type="image/svg+xml">
   <link rel="stylesheet" href="assets/studio.css">
   <script src="assets/estimate.js" defer></script>
+  <link rel="stylesheet" href="../assets/northcraft/reply-preview.css">
+  <script src="../assets/northcraft/reply-preview.js" defer></script>
 </head>
 <body id="top">
   <svg class="symbols" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
@@ -26,7 +28,7 @@
   </svg>
   <a class="skip" href="#estimate">Skip to the configurator</a>
   <aside class="demo" aria-label="Studio demo">
-    <div><strong>Northcraft Studio Demo</strong><i>·</i><span>Auto Detailing &amp; PPF Showcase</span><i>·</i><a href="../" data-home>Back to northcraftsites.com <svg aria-hidden="true"><use href="#go"/></svg></a></div>
+    <div><strong>Northcraft Studio Demo</strong><i>·</i><button class="reply-jump" type="button" aria-controls="reply-panel" aria-label="Show the 15-second reply preview">15-sec reply preview <svg viewBox="0 0 12 12" aria-hidden="true"><path d="M6 1v9M2 6l4 4 4-4" fill="none" stroke="currentColor" stroke-width="1.5"/></svg></button><i>·</i><a href="../" data-home>Back to northcraftsites.com <svg aria-hidden="true"><use href="#go"/></svg></a></div>
   </aside>
   <main>
     <section class="showroom" aria-label="Apex Ceramic and PPF Studio">
@@ -137,7 +139,22 @@
               </dl>
             </div>
             <button type="button" class="action" id="simulate">Preview shop alert <svg aria-hidden="true"><use href="#go"/></svg></button>
-            <p class="note">Sample pricing in USD. This demo never sends your selections to a shop.</p>
+            <div class="reply-sample">
+              <button type="button" id="reply-toggle" aria-expanded="false" aria-controls="reply-panel">
+                <svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linejoin="round" stroke-linecap="round"><path d="M6 18H3V4h18v14h-8l-5 4v-4H6Z"/><path d="M10 8l-3 3 3 3m-3-3h6q4 0 4 3"/></svg>
+                <span>15-Sec Instant Reply Preview</span>
+                <svg aria-hidden="true" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M1 8h14"/><path d="M8 1v14"/></svg>
+              </button>
+              <div id="reply-panel" role="region" aria-labelledby="reply-toggle" hidden>
+                <div class="reply-thread" aria-live="polite" aria-atomic="true">
+                  <div class="reply-turn"><strong>Customer</strong><p id="reply-question"></p></div>
+                  <div class="reply-turn"><strong>Apex reply</strong><p id="reply-text"></p></div>
+                  <div class="reply-turn"><strong>Private note for the team</strong><p id="reply-note"></p></div>
+                </div>
+                <small>Sample only. The goal is a reply in 15 seconds. Nothing is sent.</small>
+              </div>
+            </div>
+            <p class="note">Sample prices in USD. Your choices stay on this page.</p>
           </aside>
         </div>
       </div>

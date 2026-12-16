@@ -48,6 +48,20 @@
     {name:'Multi-Level Deck', icon:'deck', description:'Use a change in grade to make a place for dinner and a separate spot by the fire. We’ll sketch the steps between them.', visit:'Measure the drop from the back door to the lawn and sketch landings, railing lines and lighting.', bring:'Photos from the back door and from the lowest point of the yard.'},
     {name:'Polyaspartic Garage', icon:'garage', description:'Start at the slab, then work up to the finish. We’ll inspect the existing surface, door thresholds and storage that needs to stay.', visit:'Measure the garage, look for cracks or old coatings and identify a clear route for moving equipment.', bring:'A photo of the floor and a note about any past coatings.'}
   ];
+  // The preview follows the selected space without quoting or booking.
+  const inquiries = [
+    ['Can a pool fit past our narrow side gate?', 'The gate width matters for equipment access. On a site visit, we can check the route and mark out the pool before we quote. Do you know the width of the opening?', 'Check equipment access and setbacks.'],
+    ['Could we fit a grill and seating under our covered patio?', 'We can map the grill, seating and utility lines during a site visit before we quote. How many people do you usually host?', 'Check utilities and clearance around the grill.'],
+    ['Could we build two levels on a sloped yard?', 'The drop from the back door to the lawn will guide the layout. We can measure it on a site visit before we quote. Which side of the yard slopes the most?', 'Measure the grade and sketch stair locations.'],
+    ['Our garage floor has a crack. Can it still be coated?', 'We would need to inspect the slab before recommending a finish or quoting the work. Has the crack changed since you first spotted it?', 'Inspect the crack and check for old coatings.']
+  ];
+  function previewReply(index, when, yard) {
+    const [question, response, note] = inquiries[index];
+    document.getElementById('reply-question').textContent = question;
+    document.getElementById('reply-text').textContent = response;
+    const context = [projects[index].name, when && when.name, yard && yard.name].filter(Boolean);
+    document.getElementById('reply-note').textContent = context.join(' / ') + '. ' + note;
+  }
   const timeline = [
     {name:'Within 3 months', note:'Check site access and any permit needs first.'},
     {name:'3 to 6 months', note:'Work back from the season you want to use the space.'},
@@ -79,6 +93,7 @@
       $('#info-' + i).hidden = !current;
     });
     if (!wasOpen) {
+      if (step === 0) previewReply(index);
       $('#plan-title').textContent = projects[index].name;
       $('#plan-index').textContent = count(index, projects.length);
       $('#drawing').setAttribute('aria-label', 'Concept sketch: ' + projects[index].name);
@@ -102,6 +117,7 @@
     const project = projects[answers[0]];
     const when = timeline[answers[1]];
     const yard = sizes[answers[2]];
+    previewReply(answers[0] ?? 0, when, yard);
     if (step < questions.length) {
       const question = questions[step];
       const context = answers.slice(0, step).map((value, i) => questions[i].choices[value].name).join(' · ');
@@ -141,7 +157,9 @@
     const button = event.target.closest('button');
     if (!button) return;
     if (button.hasAttribute('data-value')) {
-      answers[step] = Number(button.dataset.value);
+      const next = Number(button.dataset.value);
+      if (answers[step] !== next) answers.length = step;
+      answers[step] = next;
       step++;
     } else if (button.dataset.command === 'back') {
       step = Math.max(0,step - 1);

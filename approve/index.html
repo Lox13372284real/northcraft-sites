@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="en">
+<html lang="en-US">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
@@ -20,6 +20,7 @@
       <symbol id="watch" viewBox="0 0 24 24"><path d="M12 2l8 3v6q0 7-8 11-8-4-8-11V5Z"/><path d="m8.6 11.6 2.2 2.3 4.7-5"/></symbol>
       <symbol id="place" viewBox="0 0 24 24"><path d="M20 10c0 5-8 12-8 12S4 15 4 10a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/></symbol>
       <symbol id="bolt" viewBox="0 0 24 24"><path d="M13.4 2 4 14h6l-.6 8L20 9h-7Z"/></symbol>
+      <symbol id="spark" viewBox="0 0 24 24"><path d="M12 3v4m0 10v4M3 12h4m10 0h4m-2.9-6.1-2.8 2.8m-6.6 6.6-2.8 2.8m0-12.2 2.8 2.8m6.6 6.6 2.8 2.8"/></symbol>
     </defs>
   </svg>
   <header>
@@ -54,7 +55,7 @@
           </div>
           <div class="credit">
             <strong>100% credit</strong>
-            <p id="credit-note">Upgrade within 14 calendar days of Sprint handoff and the full $590 counts toward Growth.</p>
+            <p id="credit-note">Upgrade the same site within 14 calendar days of Sprint handoff and the full $590 counts toward Growth.</p>
             <label id="credit-option" hidden>
               <input type="checkbox" id="credit" role="switch" aria-describedby="credit-note">
               <span>Request my $590 Sprint credit</span>
@@ -64,10 +65,22 @@
         <fieldset class="addons">
           <legend><b>02</b> Add what you need</legend>
           <label>
+            <svg aria-hidden="true"><use href="#spark"/></svg>
+            <span><strong>24/7 AI Lead-Catcher Setup</strong><span class="details">Email replies and a note to your phone. We target 15 seconds. You decide which jobs require a site visit before quoting.</span></span>
+            <span class="extra">+$290</span>
+            <input type="checkbox" id="ai" role="switch" aria-label="24/7 AI Lead-Catcher Setup, $290 one-time">
+          </label>
+          <label>
             <svg aria-hidden="true"><use href="#watch"/></svg>
-            <span><strong>Website Care</strong><span class="details">Monthly checks and small content updates.</span></span>
+            <span><strong>Managed AI &amp; Website Care</strong><span class="details">Ongoing reply management, content edits and review follow-ups. Requires a new or existing setup. Cancel anytime.</span></span>
+            <span class="extra">+$149<small>/mo</small></span>
+            <input type="checkbox" id="aicare" role="switch" aria-label="Managed AI and Website Care, $149 per month">
+          </label>
+          <label>
+            <svg aria-hidden="true"><use href="#watch"/></svg>
+            <span><strong>Basic Website Care</strong><span class="details">Monthly uptime checks and small content edits. Does not include AI management.</span></span>
             <span class="extra">+$99<small>/mo</small></span>
-            <input type="checkbox" id="care" role="switch" aria-label="Website Care, $99 per month">
+            <input type="checkbox" id="care" role="switch" aria-label="Basic Website Care, $99 per month">
           </label>
           <label>
             <svg aria-hidden="true"><use href="#place"/></svg>
@@ -90,6 +103,7 @@
           <dl class="items">
             <div><dt id="package">Conversion Sprint</dt><dd id="base">$590</dd></div>
             <div id="deduction" hidden><dt>Sprint credit, if eligible</dt><dd>−$590</dd></div>
+            <div id="ai-row" hidden><dt>AI Lead-Catcher setup</dt><dd>$290</dd></div>
             <div id="search-row" hidden><dt>Local SEO</dt><dd>$250</dd></div>
             <div id="rush-row" hidden><dt>Rush, if available</dt><dd>$150</dd></div>
             <div class="date"><dt>Target delivery</dt><dd id="delivery">48 hours</dd></div>

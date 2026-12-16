@@ -44,6 +44,17 @@
     byId('price').textContent = usd.format(low) + ' to ' + usd.format(high);
     byId('price-jump').textContent = byId('price').textContent;
     byId('duration').textContent = first + ' to ' + last + ' days';
+
+    // Use the same sample prices and turnaround as the configurator.
+    const vehicle = {coupe:'a sedan', suv:'an SUV', specialty:'a truck'}[car.value];
+    const label = byId('summary').textContent;
+    const prep = pack.value === 'ceramic' ? 'paint correction' : 'old film removal';
+    byId('reply-question').textContent = 'I have ' + vehicle + '. What would ' + label + ' cost, and when could I pick it up?';
+    byId('reply-text').textContent = 'For ' + vehicle + ', plan on ' + byId('price').textContent +
+      ' and ' + byId('duration').textContent + ' in the shop. We check for ' + prep +
+      ' before we confirm the price. What year and model do you drive?';
+    byId('reply-note').textContent = byId('class-name').textContent + ' / ' + label +
+      '. Confirm prep and check the calendar before offering a drop-off time.';
   }
   document.querySelector('.choices').addEventListener('change', quote);
   window.addEventListener('pageshow', quote);

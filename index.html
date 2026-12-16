@@ -1,14 +1,14 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en-US">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width,initial-scale=1">
   <meta name="theme-color" content="#E6E5E1">
-  <title>Northcraft Sites | Web design for local businesses</title>
-  <meta name="description" content="An independent studio building websites for U.S. service businesses. Explore six live demos, try the estimator and preview your design before you pay. From $590.">
+  <title>Northcraft Sites | Websites and inquiry replies for local businesses</title>
+  <meta name="description" content="Custom websites for local service businesses, with quote tools and optional AI replies for after-hours inquiries. Preview your design before you pay. From $590.">
   <link rel="canonical" href="https://northcraftsites.com/">
-  <meta property="og:title" content="Northcraft Sites | An independent web design studio">
-  <meta property="og:description" content="Try the live demos and see how a customer gets from a first look to a useful inquiry. Fixed-price websites from $590.">
+  <meta property="og:title" content="Northcraft Sites | Websites and after-hours inquiry tools">
+  <meta property="og:description" content="Try six live demos, preview a customer reply and see your design before you pay. Fixed rates from $590.">
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://northcraftsites.com/">
   <meta property="og:image" content="https://northcraftsites.com/assets/hero-detailing.jpg">
@@ -16,7 +16,7 @@
   <link rel="stylesheet" href="./assets/northcraft/studio.css">
   <script src="./assets/northcraft/studio.js" defer></script>
   <script type="application/ld+json">
-  {"@context":"https://schema.org","@type":"ProfessionalService","name":"Northcraft Sites","url":"https://northcraftsites.com/","email":"alex@northcraftsites.com","areaServed":"United States","priceRange":"$590 - $1,490","description":"Independent web design studio for local service businesses, specializing in custom websites, quote estimators and project intake tools."}
+  {"@context":"https://schema.org","@type":"ProfessionalService","name":"Northcraft Sites","url":"https://northcraftsites.com/","email":"alex@northcraftsites.com","areaServed":"United States","priceRange":"$590 - $1,780","description":"Independent web design studio for local service businesses, specializing in custom websites, quote tools and optional AI replies for routine customer questions."}
   </script>
 </head>
 <body id="top">
@@ -49,7 +49,7 @@
     <nav id="nav" aria-label="Main">
       <a class="cap" href="#work">Live demos</a>
       <a class="cap" href="#estimator">Estimator</a>
-      <a class="cap" href="#process">Process</a>
+      <a class="cap" href="#responder">Reply demo</a>
       <a class="cap" href="#pricing">Pricing</a>
       <a class="cap" href="./audit/" data-route>Free audit</a>
       <a class="cap" href="./partners/" data-route>For agencies</a>
@@ -77,15 +77,15 @@
         </svg>
       </a>
       <div class="hero-bottom">
-        <p>Websites for local businesses.<br>See yours before you pay.</p>
+        <p>Websites for local businesses.<br>Less time answering the same questions.</p>
         <div class="actions"><a class="btn yellow" href="#work">Explore live demos <svg class="icon down"><use href="#right"/></svg></a>
-        <a class="btn ghost" href="#estimator">Try the estimator <svg class="icon"><use href="#right"/></svg></a></div>
+        <a class="btn ghost" href="#responder">Try a sample reply <svg class="icon"><use href="#right"/></svg></a></div>
       </div>
     </section>
     <ul class="proof inset" aria-label="What to expect">
       <li><svg class="icon" viewBox="0 0 24 24"><path d="M2 12a10 10 0 1 0 20 0 10 10 0 1 0-20 0Zm10-6v6l4 2"/></svg>48-hour landing pages</li>
       <li><svg class="icon" viewBox="0 0 24 24"><path d="M3 4h9l10 10-8 8L3 11Zm5 4h.01" stroke-linejoin="round"/></svg>Fixed rates from $590</li>
-      <li><svg class="icon" viewBox="0 0 24 24"><path d="M2 6h20v13H2zM5 6V3h14v3M2 10l10 4 10-4"/></svg>No monthly retainers</li>
+      <li><svg class="icon" viewBox="0 0 24 24"><path d="M13 2 4 14h6l-1 8 11-13h-7Z" stroke-linejoin="round"/></svg>15-second reply goal</li>
       <li><svg class="icon" viewBox="0 0 24 24"><path d="m12 2 9 4v6q-1 7-9 10-8-3-9-10V6ZM7 12l3 3 6-6"/></svg>You own the site</li>
     </ul>
     <div class="ribbon" aria-hidden="true">
@@ -196,6 +196,51 @@
       </div>
       <noscript>Turn on JavaScript to try the interactive estimator.</noscript>
     </section>
+    <section id="responder" class="responder inset" aria-labelledby="resp-title">
+      <div class="intro">
+        <div>
+          <p class="meta"><svg class="icon"><use href="#burst"/></svg>24/7 AI lead catcher</p>
+          <h2 id="resp-title">Reply while your hands are full.</h2>
+        </div>
+        <p>A customer asks for a quote at 9 p.m. You’re done for the day. Try a question to see the reply they’d get and the note you’d find on your phone. Our target is 15 seconds, not a guaranteed delivery time.</p>
+      </div>
+      <div class="ai-bench">
+        <div class="ai-trades" role="group" aria-label="Select business mode">
+          <button type="button" class="ai-pill" data-ai-trade="detailing" aria-pressed="true">Detailing &amp; PPF</button>
+          <button type="button" class="ai-pill" data-ai-trade="epoxy" aria-pressed="false">Garage coatings</button>
+          <button type="button" class="ai-pill" data-ai-trade="pools" aria-pressed="false">Pools &amp; remodeling</button>
+          <button type="button" class="ai-pill" data-ai-trade="care" aria-pressed="false">Home care &amp; med spas</button>
+        </div>
+        <div class="ai-grid">
+          <div class="ai-ask">
+            <p class="ai-guard" id="aiGuardBadge">Only approved price ranges</p>
+            <p class="ai-label">Pick a customer question.</p>
+            <div class="ai-presets" id="aiPresets" tabindex="-1" role="group" aria-label="Sample customer questions"></div>
+            <div id="aiCustom">
+              <label class="ai-label" for="aiInput">Or try your own question.</label>
+              <div class="ai-form">
+                <input id="aiInput" type="text" maxlength="200" autocomplete="off" spellcheck="false" aria-describedby="aiPrivacy" placeholder="How much does it cost?">
+                <button type="button" id="aiAskBtn" class="btn dark" aria-controls="aiResults">Test reply <svg class="icon" aria-hidden="true"><use href="#right"/></svg></button>
+              </div>
+              <small id="aiPrivacy">Your text stays in this tab. Leave out personal details.</small>
+            </div>
+            <p class="ai-note" id="aiStatus" role="status">Sample reply. No customer is contacted.</p>
+          </div>
+          <div class="ai-cards" id="aiResults" aria-live="polite" aria-atomic="true">
+            <article class="ai-card ai-customer">
+              <div class="receipt"><span>Customer reply</span><span id="aiModeTag">Instant reply</span></div>
+              <p id="aiCustomerReply" class="ai-body"></p>
+              <p id="aiNextStep" class="ai-next"></p>
+            </article>
+            <article class="ai-card ai-owner">
+              <div class="receipt"><span>Private note to you</span><span class="ai-tag" id="aiPriority">High-intent lead</span></div>
+              <p id="aiOwnerSummary" class="ai-summary"></p>
+              <a class="ai-details" href="#addon-title">See setup and pricing <svg class="icon" aria-hidden="true"><use href="#right"/></svg></a>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
     <section class="process inset" id="process" aria-labelledby="process-title">
       <div>
         <p class="meta"><svg class="icon"><use href="#burst"/></svg>The process</p>
@@ -212,7 +257,7 @@
       <div class="intro"><div><p class="meta"><svg class="icon"><use href="#burst"/></svg>Studio pricing</p><h2 id="pricing-title">Two flat rates.</h2></div>
         <p>Timelines start on the agreed date once scope, materials and funding are in place.</p>
       </div>
-      <p class="credit"><svg class="icon" aria-hidden="true"><use href="#burst"/></svg><span><strong>Start small. Keep the full credit.</strong> Upgrade within 14 calendar days of Sprint handoff and the full $590 paid counts toward Growth. $900 remaining before add-ons.</span></p>
+      <p class="credit"><svg class="icon" aria-hidden="true"><use href="#burst"/></svg><span><strong>Start small. Keep the full credit.</strong> Upgrade the same site within 14 calendar days of Sprint handoff. Your full $590 payment counts toward Growth, leaving $900 before add-ons.</span></p>
       <div class="tiers">
         <article>
           <div class="tier-head"><h3>Conversion Sprint</h3><span>48 hours</span></div>
@@ -231,6 +276,18 @@
           <a class="plan-link" href="./approve/index.html?plan=growth">Review Growth options <svg class="icon"><use href="#right"/></svg></a>
         </article>
       </div>
+      <aside class="addon-bar" aria-labelledby="addon-title">
+        <div class="addon-copy">
+          <p class="addon-kicker"><span>Optional time-saver</span>Zero lock-in</p>
+          <h3 id="addon-title">24/7 AI Lead-Catcher</h3>
+          <p>Give customers a useful first answer while you’re on a job. We set up email replies and a short note to your phone. You choose which rates to share and which jobs need a site visit. We test the 15-second reply goal with you before launch.</p>
+        </div>
+        <div class="addon-cta">
+          <p class="addon-fee">+$290 <small>USD setup</small></p>
+          <p class="addon-sub">Optional managed AI, edits and review follow-ups for $149/month. Cancel anytime.</p>
+          <a class="btn yellow" href="./approve/index.html?plan=sprint&amp;ai=1">Review Sprint + AI <svg class="icon"><use href="#right"/></svg></a>
+        </div>
+      </aside>
     </section>
   </main>
   <footer id="contact">
