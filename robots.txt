@@ -1,5 +1,6 @@
 User-agent: *
 Allow: /
+Disallow: /p/
 Disallow: /atd-automotive-clearwater/
 Disallow: /attention-2-detailing/
 Disallow: /b-precise-detailing/

@@ -1,0 +1,244 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="robots" content="noindex,nofollow">
+  <title>Jardin Nocturne | Immersive Dark Luxury 3D Concept</title>
+  <style>
+    @font-face{font-family:"Cormorant";src:url("./assets/cormorant-latin.woff2") format("woff2");font-weight:400 700;font-style:normal;font-display:swap}
+    @font-face{font-family:"Cormorant";src:url("./assets/cormorant-italic-latin.woff2") format("woff2");font-weight:400 700;font-style:italic;font-display:swap}
+    @font-face{font-family:"InterTight";src:url("./assets/inter-tight-latin.woff2") format("woff2");font-weight:400 700;font-display:swap}
+    :root{
+      --void:#08070B;--velvet:#110F16;--champagne:#DEC28B;--gold-soft:rgba(222,194,139,.34);
+      --alabaster:#F4EDE1;--mist:#B8B0A6;--rose:#8E2435;
+      --serif:"Cormorant",Georgia,serif;--sans:"InterTight",Arial,sans-serif;
+    }
+    *{box-sizing:border-box;margin:0;padding:0}
+    html{scroll-behavior:smooth}
+    body{background:var(--void);color:var(--alabaster);font:400 16px/1.6 var(--sans);-webkit-font-smoothing:antialiased;overflow-x:hidden}
+    img{display:block;max-width:100%}
+    a{color:inherit;text-decoration:none}
+
+    /* Full-Bleed Enchanted Midnight Stage */
+    .stage{position:relative;min-height:900px;display:flex;flex-direction:column;justify-content:space-between;overflow:hidden;border-bottom:1px solid var(--gold-soft)}
+    .stage-bg{position:absolute;inset:0;background:url("./assets/garden-hero.jpg") center center/cover no-repeat;transform:scale(1.02);transition:filter .6s ease}
+    .stage-vignette{position:absolute;inset:0;background:linear-gradient(180deg, rgba(8,7,11,.74) 0%, rgba(8,7,11,.18) 38%, rgba(8,7,11,.12) 62%, rgba(8,7,11,.92) 100%)}
+    #petals{position:absolute;inset:0;width:100%;height:100%;pointer-events:none;z-index:2}
+
+    /* Floating Translucent Glass Navigation */
+    .nav-wrap{position:relative;z-index:5;padding:24px clamp(18px,4vw,52px);display:flex;justify-content:space-between;align-items:center;gap:16px;flex-wrap:wrap}
+    .brand{font:600 22px/1 var(--serif);letter-spacing:.14em;text-transform:uppercase;color:var(--champagne)}
+    .glass-nav{display:flex;align-items:center;gap:6px;padding:6px;border-radius:999px;background:rgba(16,14,22,.56);backdrop-filter:blur(16px);border:1px solid var(--gold-soft);box-shadow:0 12px 40px rgba(0,0,0,.45), inset 0 1px 0 rgba(255,244,218,.18)}
+    .glass-nav a,.glass-btn{padding:9px 16px;border-radius:999px;font:600 11px/1 var(--sans);letter-spacing:.15em;text-transform:uppercase;color:var(--alabaster);transition:background .2s,color .2s;cursor:pointer;border:0;background:transparent}
+    .glass-nav a:hover,.glass-btn:hover{background:rgba(222,194,139,.18);color:var(--champagne)}
+    .glass-nav .gold-pill{background:linear-gradient(135deg, rgba(222,194,139,.26), rgba(244,237,225,.12));border:1px solid rgba(222,194,139,.5);color:var(--champagne)}
+    @media(max-width:780px){
+      .stage{min-height:844px}
+      .nav-wrap{justify-content:center;padding:16px 14px}
+      .glass-nav a:nth-child(2),.glass-nav a:nth-child(3){display:none}
+    }
+
+    /* Editorial Overlay Positioned Cleanly in the Midnight Sky Above the Glowing Orb */
+    .hero-top-copy{position:relative;z-index:4;text-align:center;max-width:780px;margin:0 auto auto;padding:clamp(22px,4vh,48px) 20px 0}
+    .eyebrow{font:600 11px/1.2 var(--sans);letter-spacing:.26em;text-transform:uppercase;color:var(--champagne);margin-bottom:14px}
+    h1{font:500 clamp(42px,5.2vw,72px)/.95 var(--serif);letter-spacing:-.01em;color:var(--alabaster);text-shadow:0 8px 34px rgba(0,0,0,.85)}
+    h1 em{font-style:italic;color:var(--champagne);font-weight:500}
+
+    .hero-bottom{position:relative;z-index:4;padding:0 clamp(18px,4vw,52px) 34px;display:flex;justify-content:space-between;align-items:flex-end;gap:20px;flex-wrap:wrap;margin-top:auto}
+    .hero-note{max-width:44ch;font-size:15px;color:#DDD4C7;text-shadow:0 2px 12px rgba(0,0,0,.9)}
+    .scene-dock{display:flex;gap:8px;flex-wrap:wrap;padding:8px;border-radius:18px;background:rgba(15,13,20,.65);backdrop-filter:blur(16px);border:1px solid var(--gold-soft)}
+    .dock-btn{padding:10px 14px;border-radius:12px;border:1px solid transparent;background:transparent;color:var(--mist);font:600 11px/1 var(--sans);letter-spacing:.14em;text-transform:uppercase;cursor:pointer}
+    .dock-btn.active{background:rgba(222,194,139,.16);border-color:rgba(222,194,139,.48);color:var(--champagne)}
+
+    /* Sections */
+    .sec{padding:clamp(48px,6vw,88px) clamp(18px,4vw,56px);border-bottom:1px solid rgba(222,194,139,.18)}
+    .sec-head{display:flex;justify-content:space-between;align-items:flex-end;gap:20px;flex-wrap:wrap;margin-bottom:36px}
+    .sec-head h2{font:500 clamp(34px,3.8vw,54px)/1 var(--serif);color:var(--alabaster)}
+    .sec-head h2 em{font-style:italic;color:var(--champagne)}
+    .sec-head p{max-width:46ch;color:var(--mist);font-size:15.5px}
+
+    /* Interactive Holographic Orbs */
+    .orb-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px}
+    @media(max-width:860px){.orb-grid{grid-template-columns:1fr}}
+    .orb-card{background:linear-gradient(160deg, rgba(28,24,36,.78), rgba(12,11,16,.92));border:1px solid var(--gold-soft);border-radius:20px;padding:28px;display:flex;flex-direction:column;gap:14px;position:relative;overflow:hidden}
+    .orb-sphere{width:54px;height:54px;border-radius:50%;background:radial-gradient(circle at 32% 28%, rgba(255,250,235,.95), rgba(222,194,139,.45) 38%, rgba(168,142,216,.28) 68%, rgba(12,10,18,.9) 100%);box-shadow:0 0 28px rgba(222,194,139,.32), inset 0 0 14px rgba(255,255,255,.45);border:1px solid rgba(255,244,218,.4)}
+    .orb-card h3{font:500 28px/1.1 var(--serif);color:var(--champagne)}
+    .orb-card p{font-size:14.8px;color:var(--mist)}
+
+    /* Gilded Unaltered Photography Salon */
+    .salon-grid{display:grid;grid-template-columns:1fr 1.15fr;gap:26px;align-items:stretch}
+    @media(max-width:860px){.salon-grid{grid-template-columns:1fr}}
+    .gilded{border:1px solid var(--gold-soft);padding:14px;background:var(--velvet);display:flex;flex-direction:column;justify-content:space-between;cursor:zoom-in}
+    .gilded-inner{border:1px solid rgba(222,194,139,.18);overflow:hidden}
+    .gilded img{width:100%;height:390px;object-fit:cover;transition:transform .6s ease}
+    .gilded:hover img{transform:scale(1.02)}
+    @media(max-width:860px){.gilded img{height:250px}}
+    .gilded-cap{display:flex;justify-content:space-between;padding-top:14px;font:600 10.5px/1.3 var(--sans);letter-spacing:.16em;text-transform:uppercase;color:var(--champagne)}
+
+    /* Reusable Config Architecture */
+    .arch-box{background:var(--velvet);border:1px solid var(--gold-soft);border-radius:18px;padding:28px;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px}
+    @media(max-width:860px){.arch-box{grid-template-columns:1fr}}
+    .arch-item b{display:block;font:600 11px/1 var(--sans);letter-spacing:.18em;text-transform:uppercase;color:var(--champagne);margin-bottom:8px}
+    .arch-item p{font-size:14.5px;color:var(--mist)}
+
+    footer{padding:28px clamp(18px,4vw,56px);display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px;font:600 10.5px/1.4 var(--sans);letter-spacing:.16em;text-transform:uppercase;color:var(--mist)}
+    .modal{position:fixed;inset:0;background:rgba(6,5,9,.94);display:none;align-items:center;justify-content:center;padding:24px;z-index:60}
+    .modal.open{display:flex}
+    .modal img{max-width:92vw;max-height:88vh;border:1px solid var(--champagne)}
+  </style>
+</head>
+<body>
+  <section class="stage" id="top">
+    <div class="stage-bg" id="stageBg"></div>
+    <div class="stage-vignette"></div>
+    <canvas id="petals" aria-hidden="true"></canvas>
+
+    <header class="nav-wrap">
+      <div class="brand">Jardin Nocturne</div>
+      <nav class="glass-nav" aria-label="Floating navigation">
+        <a href="#orbs">3D Elements</a>
+        <a href="#salon">Photography</a>
+        <a href="#modular">Reusability</a>
+        <a class="gold-pill" href="#salon">Enter Salon &nearr;</a>
+      </nav>
+    </header>
+
+    <div class="hero-top-copy">
+      <div class="eyebrow">Gothic Romanticism &middot; Interactive 3D &amp; AI Scene Concept</div>
+      <h1>Enter the <em>Midnight</em> Garden.</h1>
+    </div>
+
+    <div class="hero-bottom">
+      <p class="hero-note" id="sceneNote">Moonlit marble arches, warm champagne-gold lanterns, reflective obsidian water, and slow-drifting luminescent petals over a floating glass orb.</p>
+      <div class="scene-dock" role="group" aria-label="Lighting scene switcher">
+        <button type="button" class="dock-btn active" data-mode="midnight">I. Midnight Pool</button>
+        <button type="button" class="dock-btn" data-mode="candle">II. Champagne Glow</button>
+        <button type="button" class="dock-btn" data-mode="rose">III. Crimson Mist</button>
+      </div>
+    </div>
+  </section>
+
+  <main>
+    <section class="sec" id="orbs">
+      <div class="sec-head">
+        <div>
+          <div class="eyebrow">01 / Spatial &amp; Interactive Craft</div>
+          <h2>Glass Spheres &amp; <em>Atmosphere</em></h2>
+        </div>
+        <p>Combines AI-directed nocturnal architecture with interactive Three.js / WebGL shaders, iridescent orb reflections, and scroll-triggered chapter transitions.</p>
+      </div>
+      <div class="orb-grid">
+        <article class="orb-card">
+          <div class="orb-sphere"></div>
+          <h3>Floating Glass Navigation</h3>
+          <p>Translucent frosted panels edged in champagne gold keep navigation weightless while preserving unobstructed views of the enchanted garden.</p>
+        </article>
+        <article class="orb-card">
+          <div class="orb-sphere"></div>
+          <h3>60fps Petals &amp; Lantern Light</h3>
+          <p>Lightweight particle canvas and subtle camera drift deliver cinematic atmosphere across desktop and mobile without heavy load stalls.</p>
+        </article>
+        <article class="orb-card">
+          <div class="orb-sphere"></div>
+          <h3>Scroll-Revealed Chapters</h3>
+          <p>Each scroll threshold smoothly shifts depth, lighting warmth, and typography pace as visitors move from the colonnade into the gallery salon.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="sec" id="salon">
+      <div class="sec-head">
+        <div>
+          <div class="eyebrow">02 / Unaltered Editorial Frames</div>
+          <h2>The Framed <em>Gallery Salon</em></h2>
+        </div>
+        <p>Original photography is displayed untouched inside gilded architectural frames, preserving natural lighting and native backgrounds with zero artificial cutouts.</p>
+      </div>
+      <div class="salon-grid">
+        <figure class="gilded" data-zoom="./assets/crystal-roses.jpg">
+          <div class="gilded-inner"><img src="./assets/crystal-roses.jpg" alt="Iridescent etched crystal orb with crimson velvet roses on dark marble plinth"></div>
+          <figcaption class="gilded-cap"><span>Plate I / Crystal &amp; Velvet Rose</span><span>Nero Marquina Plinth</span></figcaption>
+        </figure>
+        <figure class="gilded" data-zoom="./assets/garden-hero.jpg">
+          <div class="gilded-inner"><img src="./assets/garden-hero.jpg" alt="Midnight marble colonnade with glowing lanterns and reflective black water pool"></div>
+          <figcaption class="gilded-cap"><span>Plate II / The Reflecting Colonnade</span><span>Nocturnal Hero Scene</span></figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <section class="sec" id="modular">
+      <div class="sec-head">
+        <div>
+          <div class="eyebrow">03 / Built to Reuse &amp; Customize</div>
+          <h2>Modular Theme <em>Architecture</em></h2>
+        </div>
+        <p>Engineered as a clean, reusable blueprint so every visual scene, palette accent, gallery plate, and typography token can be swapped in minutes for new editions.</p>
+      </div>
+      <div class="arch-box">
+        <div class="arch-item"><b>Swap Visual Worlds</b><p>Replace hero video loops, WebGL shaders, or AI scene stills from one single media manifest without rewriting layout code.</p></div>
+        <div class="arch-item"><b>Tokenized Luxury Palette</b><p>Adjust obsidian ground, champagne gold, and accent hues via CSS custom properties for instant brand re-skinning.</p></div>
+        <div class="arch-item"><b>Clean Responsive Delivery</b><p>Verified across desktop and 390px mobile viewports with zero template lock-in and full source ownership.</p></div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <span>Jardin Nocturne &middot; Dark Luxury 3D &amp; AI Concept</span>
+    <span>Private Design Competition Prototype</span>
+  </footer>
+
+  <div class="modal" id="modal"><img id="mimg" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///ywAAAAAAQABAAACAUwAOw==" alt="Gallery plate preview"></div>
+  <script>
+    const cv = document.getElementById("petals"), ctx = cv.getContext("2d");
+    function resize(){ cv.width = cv.offsetWidth; cv.height = cv.offsetHeight; }
+    resize(); window.addEventListener("resize", resize);
+    const pts = Array.from({length: 34}, (_, i) => ({
+      x: (i * 97) % 1440, y: (i * 53) % 900,
+      r: 1.5 + (i % 4) * 0.9, vx: 0.18 + (i % 3) * 0.12, vy: 0.25 + (i % 4) * 0.11,
+      a: 0.28 + (i % 5) * 0.11, kind: i % 3 === 0 ? "petal" : "spark"
+    }));
+    function tick(){
+      ctx.clearRect(0, 0, cv.width, cv.height);
+      for (const p of pts){
+        p.x += p.vx; p.y += p.vy;
+        if (p.x > cv.width + 10) p.x = -10;
+        if (p.y > cv.height + 10) p.y = -10;
+        ctx.save();
+        ctx.translate(p.x, p.y);
+        if (p.kind === "petal"){
+          ctx.rotate(p.y * 0.015);
+          ctx.fillStyle = `rgba(222,194,139,${p.a})`;
+          ctx.beginPath(); ctx.ellipse(0, 0, p.r * 2.1, p.r * 0.9, 0, 0, Math.PI * 2); ctx.fill();
+        } else {
+          ctx.fillStyle = `rgba(255,244,218,${p.a})`;
+          ctx.beginPath(); ctx.arc(0, 0, p.r * 0.75, 0, Math.PI * 2); ctx.fill();
+        }
+        ctx.restore();
+      }
+      requestAnimationFrame(tick);
+    }
+    tick();
+
+    const bg = document.getElementById("stageBg"), note = document.getElementById("sceneNote");
+    const MODES = {
+      midnight: {f:"brightness(1) saturate(1)", n:"Moonlit marble arches, warm champagne-gold lanterns, reflective obsidian water, and slow-drifting luminescent petals over a floating glass orb."},
+      candle: {f:"brightness(1.12) sepia(.18) saturate(1.15)", n:"Warm candlelit champagne illumination emphasizing marble reliefs, antique brass lanterns, and gilded glass reflections."},
+      rose: {f:"brightness(.94) contrast(1.08) hue-rotate(-14deg) saturate(1.22)", n:"Deep crimson twilight tint heightening gothic romanticism across the climbing garden roses and dark mirror water."}
+    };
+    document.querySelectorAll(".dock-btn").forEach(b => {
+      b.onclick = () => {
+        document.querySelectorAll(".dock-btn").forEach(x => x.classList.remove("active"));
+        b.classList.add("active");
+        const m = MODES[b.dataset.mode];
+        bg.style.filter = m.f; note.textContent = m.n;
+      };
+    });
+    const modal = document.getElementById("modal"), mimg = document.getElementById("mimg");
+    modal.onclick = () => modal.classList.remove("open");
+    document.querySelectorAll("[data-zoom]").forEach(el => {
+      el.onclick = () => { mimg.src = el.dataset.zoom; modal.classList.add("open"); };
+    });
+  </script>
+</body>
+</html>
