@@ -1,0 +1,28 @@
+# Northcraft Sites
+
+> Independent web design and inquiry-automation studio serving US local service businesses and white-label PPC/SEO agencies. Preview your custom design before you pay.
+
+## Core Commercial Offers (USD, Fixed Rates, Zero Lock-In)
+- **Conversion Sprint ($590 USD, 48 hours):** Single-page custom website built on the client's real photography, interactive quote estimator or 3-step consultation form, and fast static hosting. Full $590 credit applies toward Growth within 14 calendar days.
+- **Growth Multi-Page Site ($1,490 USD, 5 days):** Up to 6 custom pages with art direction, multi-service estimator or booking flow, local SEO structure, and mobile QA.
+- **24/7 AI Lead-Catcher Setup (+$290 USD one-time):** After-hours inquiry reply helper targeting 15-second responses and concise owner phone summaries, with strict trade guardrails (never invents contractor prices; optional $149/month managed care).
+- **White-Label Agency Pages ($590 / $790 USD):** Unbranded 48-hour landing pages for US/UK PPC and SEO agencies ($790 includes AI Lead-Catcher + CRM webhook template). Zero client calls required.
+
+## Key Pages
+- Home & Live Demos: https://northcraftsites.com/
+- Auto Detailing, Ceramic & PPF Websites: https://northcraftsites.com/detailing-ppf-websites/
+- Custom Pool, Roofing & Remodeling Websites: https://northcraftsites.com/contractor-pool-websites/
+- 24/7 AI Lead-Catcher for Local Businesses: https://northcraftsites.com/ai-lead-catcher/
+- White-Label Agency Partners: https://northcraftsites.com/partners/
+- Scope & Pricing Configurator: https://northcraftsites.com/approve/
+- Free 60-Second Conversion Self-Audit: https://northcraftsites.com/audit/
+
+## Live Interactive Industry Demos
+- Auto Detailing & PPF (Apex Ceramic & PPF): https://northcraftsites.com/demo-detailing/
+- Custom Pools & Outdoor Living (Crestline Outdoor): https://northcraftsites.com/demo-outdoor/
+- Specialty Cafe & Catering (Roast & Ritual): https://northcraftsites.com/demo-hospitality/
+- MedSpa & Aesthetics (Solstice): https://northcraftsites.com/demo-medspa/
+- Kitchen & Bath Remodeling: https://northcraftsites.com/demo-remodeling/
+
+## Contact
+- Email: alex@northcraftsites.com

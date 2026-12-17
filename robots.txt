@@ -1,0 +1,15 @@
+User-agent: *
+Allow: /
+Disallow: /atd-automotive-clearwater/
+Disallow: /attention-2-detailing/
+Disallow: /b-precise-detailing/
+Disallow: /blessed-touches-detailing/
+Disallow: /epoxy-werx-phoenix/
+Disallow: /frisco-film-garage/
+Disallow: /hardcore-epoxy-detroit/
+Disallow: /mac-epoxy-floors/
+Disallow: /marvelous-epoxy-phoenix/
+Disallow: /schwartz-construction-decks/
+Disallow: /gracewell-preview/
+
+Sitemap: https://northcraftsites.com/sitemap.xml
